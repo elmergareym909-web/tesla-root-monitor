@@ -1,27 +1,20 @@
 # Tesla 车机 Root 开源生态 · 增量监控报告
 
-- 生成时间：2026-12-30T23:36:10+00:00
+- 生成时间：2026-12-30T23:46:38+00:00
 - 监控仓库：22 个；累计发现：11 个
-- GitHub API 请求：59 次；GitHub 通道缓存补全：0 次；剩余配额：4952
-- 事件统计：P0 0 · P1 2 · P2 0
-
-## P1 · 重要变化
-
-| 类型 | 对象 | 标题 | 详情 |
-|---|---|---|---|
-| repo_push | SZK01010101010101/tesla-rootssh | [仓库有新推送: SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | pushed_at: 2026-12-30T14:24:12Z → 2026-12-30T23:17:22Z |
-| new_commit | SZK01010101010101/tesla-rootssh | [新提交: SZK01010101010101/tesla-rootssh@c4c24649](https://github.com/SZK01010101010101/tesla-rootssh/commit/c4c246495956211127c3f4bd814ca91ae302965d) | merge PR #22 (fsd-cn full adaptation) into main |
+- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4916
+- 事件统计：P0 0 · P1 0 · P2 0
 
 ## 核心仓库快照
 
 | 仓库 | 路线 | 星标 | 许可 | 最新版本 | 最新提交 | 最近推送 |
 |---|---|---:|---|---|---|---|
-| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 416 | NOASSERTION | v1.0.5 | c1b4c1b4 | 2026-12-30 |
-| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 326 | NO-LICENSE | v1.1.6 | c4c24649 | 2026-12-30 |
+| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 417 | NOASSERTION | v1.0.5 | c1b4c1b4 | 2026-12-30 |
+| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 328 | NO-LICENSE | v1.1.6 | c4c24649 | 2026-12-30 |
 | [XiaoMiku01/allplay-tesla](https://github.com/XiaoMiku01/allplay-tesla) | root-dependent | 249 | MIT | - | 3666d48a | 2026-12-30 |
 | [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 166 | AGPL-3.0 | v2.9.2 | ebf95aad | 2026-12-29 |
 | [rapRabbit/esp32-lvm-gadget](https://github.com/rapRabbit/esp32-lvm-gadget) | LVM-PV | 65 | NO-LICENSE | - | 4ab7ead8 | 2026-12-30 |
-| [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 39 | MIT | - | f659147c | 2026-12-30 |
+| [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 42 | MIT | - | f659147c | 2026-12-30 |
 | [AfeiFun/TslaRoot](https://github.com/AfeiFun/TslaRoot) | udev-REMOVE_CMD | 36 | MIT | - | 94236fbe | 2026-12-28 |
 | [Kaiser-DMr/esp32-lvm-gadget-static-analysis](https://github.com/Kaiser-DMr/esp32-lvm-gadget-static-analysis) | LVM-PV | 31 | NOASSERTION | - | 56348050 | 2026-12-30 |
 | [981773252/tesla-usb-root-mark-panel](https://github.com/981773252/tesla-usb-root-mark-panel) | udev-REMOVE_CMD | 26 | NOASSERTION | v1.0.9 | 1b1912fb | 2026-12-30 |
@@ -75,9 +68,5 @@
 - 严格区分「研究监控」与「实机操作」；本报告只采集公开仓库元数据与 README，不执行任何利用代码。
 - 关注两类供应链风险：公开示例 SSH 私钥被复用、以及仓库新增卡密/联网激活或改为非 OSI 许可。
 
-## 采集告警
-
-- search 配额不足，跳过剩余发现查询
-
 ---
-生成于 2026-12-30T23:36:10 · Tesla 车机 Root 开源生态监控
+生成于 2026-12-30T23:46:38 · Tesla 车机 Root 开源生态监控

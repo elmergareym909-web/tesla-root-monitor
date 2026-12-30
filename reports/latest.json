@@ -1,35 +1,14 @@
 {
-  "generated_at": "2026-12-30T23:36:10+00:00",
+  "generated_at": "2026-12-30T23:46:38+00:00",
   "baseline": false,
-  "api_calls": 59,
+  "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4952,
-  "rate_limit_search": 1,
+  "rate_limit_remaining": 4916,
+  "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 11,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
-      "detail": "pushed_at: 2026-12-30T14:24:12Z → 2026-12-30T23:17:22Z",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
-      "time": "2026-12-30T23:35:34+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新提交: SZK01010101010101/tesla-rootssh@c4c24649",
-      "detail": "merge PR #22 (fsd-cn full adaptation) into main",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/c4c246495956211127c3f4bd814ca91ae302965d",
-      "time": "2026-12-30T23:35:35+00:00"
-    }
-  ],
-  "warnings": [
-    "search 配额不足，跳过剩余发现查询"
-  ],
+  "events": [],
+  "warnings": [],
   "state": {
     "repos": {
       "Kaiser-DMr/Tesla-CMD": {
@@ -60,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 416,
+        "stars": 417,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -86,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T23:17:22Z",
         "pushed_at_source": "api",
-        "stars": 326,
+        "stars": 328,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -194,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T19:29:19Z",
         "pushed_at_source": "api",
-        "stars": 39,
+        "stars": 42,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -1394,7 +1373,7 @@
         "2026.45.3.1",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-30T23:36:10+00:00",
+      "last_check": "2026-12-30T23:46:38+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1417,8 +1396,8 @@
         }
       }
     },
-    "run_count": 4,
-    "generated_at": "2026-12-30T23:36:10+00:00",
+    "run_count": 5,
+    "generated_at": "2026-12-30T23:46:38+00:00",
     "baseline": true
   }
 }
