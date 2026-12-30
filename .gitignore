@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+inspection/
+supplement.json
+build_supplement.py
+reports/kit-inspection-*.md

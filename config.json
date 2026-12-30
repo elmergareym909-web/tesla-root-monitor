@@ -1,0 +1,99 @@
+{
+  "name": "Tesla 车机 Root 开源生态监控",
+  "timezone": "Asia/Shanghai",
+  "github_api": "https://api.github.com",
+  "watched_repos": [
+    {"repo": "Kaiser-DMr/Tesla-CMD", "tier": "core", "route": "udev-REMOVE_CMD"},
+    {"repo": "Kaiser-DMr/Tesla-USB-Root", "tier": "core", "route": "udev-REMOVE_CMD"},
+    {"repo": "SZK01010101010101/tesla-rootssh", "tier": "core", "route": "udev-REMOVE_CMD"},
+    {"repo": "981773252/tesla-usb-root-mark-panel", "tier": "core", "route": "udev-REMOVE_CMD"},
+    {"repo": "Kaiser-DMr/esp32-lvm-gadget-static-analysis", "tier": "core", "route": "LVM-PV"},
+    {"repo": "rapRabbit/esp32-lvm-gadget", "tier": "core", "route": "LVM-PV"},
+    {"repo": "Bruce-Ming/tesla-infoz-usb-lvm-root", "tier": "core", "route": "LVM-PV"},
+    {"repo": "jiahao2333/PlaidBox", "tier": "core", "route": "no-root-alternative"},
+    {"repo": "AfeiFun/TslaRoot", "tier": "core", "route": "udev-REMOVE_CMD"},
+    {"repo": "XiaoMiku01/allplay-tesla", "tier": "core", "route": "root-dependent"},
+    {"repo": "AfeiFun/MCU2-CarPlay", "tier": "core", "route": "root-dependent"},
+    {"repo": "zhygyy/MCU2-CarPlay", "tier": "core", "route": "root-dependent"},
+    {"repo": "AfeiFun/MCU2-Hongguo", "tier": "ecosystem", "route": "root-dependent"},
+    {"repo": "DooperJ/MCU2-CarPlay", "tier": "ecosystem", "route": "root-dependent"},
+    {"repo": "cn0xroot/Tesla_OS_On_QEMU", "tier": "ecosystem", "route": "firmware-research"},
+    {"repo": "derrickyau9/tsla-infotainment-lab", "tier": "ecosystem", "route": "firmware-research"},
+    {"repo": "UnmetDecade/AllPlay", "tier": "ecosystem", "route": "upstream-dependency"},
+    {"repo": "LukeNL/tesla-mcu1-u-boot", "tier": "ecosystem", "route": "mcu1-historical"},
+    {"repo": "Jagganaut/tesla", "tier": "ecosystem", "route": "mcu1-historical"},
+    {"repo": "jnuyens/freedomev", "tier": "ecosystem", "route": "mcu1-historical"},
+    {"repo": "AnalyticETH/tesla-security-research", "tier": "ecosystem", "route": "cve-research"},
+    {"repo": "yizhixiaoheigou/DashPlay", "tier": "ecosystem", "route": "no-root-alternative"}
+  ],
+  "discovery_queries": [
+    {"q": "\"REMOVE_CMD\" tesla", "route": "udev-REMOVE_CMD"},
+    {"q": "\"Intel Raid ISM Cfg Sig\" tesla", "route": "udev-REMOVE_CMD"},
+    {"q": "\"2026.26.200.11\" tesla", "route": "firmware-specific"},
+    {"q": "\"2026.26.300.12\" root tesla", "route": "firmware-specific"},
+    {"q": "tesla LVM PV root", "route": "LVM-PV"},
+    {"q": "\"B_66030\"", "route": "LVM-PV"},
+    {"q": "esp32-lvm-gadget", "route": "LVM-PV"},
+    {"q": "tesla udev blkid root", "route": "udev-REMOVE_CMD"},
+    {"q": "tesla 车机 root", "route": "generic-cn"},
+    {"q": "tesla rootssh", "route": "root-channel"},
+    {"q": "\"50-udev-default.rules\" tesla", "route": "udev-REMOVE_CMD"},
+    {"q": "tesla infotainment root ssh", "route": "generic-en"},
+    {"q": "tesla-usb-root", "route": "udev-REMOVE_CMD"},
+    {"q": "tesla-infoz", "route": "firmware-patch"},
+    {"q": "hasWebcamLocale tesla", "route": "firmware-patch"},
+    {"q": "PlaidBox tesla", "route": "no-root-alternative"}
+  ],
+  "firmware_sources": [
+    "https://www.notateslaapp.com/software-updates/",
+    "https://zh.stats.tessie.com/versions"
+  ],
+  "known_firmware": {
+    "vulnerable_verified": ["2026.26.200.11", "2026.26.6.5"],
+    "udev_hook_removed": ["2026.26.300.12"],
+    "udev_patched": ["2026.38.5.13"],
+    "lvm_route_reported": ["2026.26.300.12"],
+    "lvm_route_constraints": {
+      "verified_layout": "B_66030（B 布局 / cmd->filter 偏移 0x66030 / 32 个 udev 环境变量 / lvm2 2.03.31 / 内核 5.4 无 DISKSEQ）",
+      "trigger": "69-dm-lvm.rules → root lvm pvscan → 伪造 VG 元数据堆越界写 → PV 扇区 0 脚本",
+      "evidence": "单次、自述、截断的真车 marker 证据（uid=0(root)）；agent 版端到端成功无随包证据",
+      "persistence": "不持久化，拔盘或重启失效；Wi-Fi AP lvmtest123 + 无鉴权明文 HTTP root 通道"
+    }
+  },
+  "patterns": {
+    "firmware_version": "20\\d{2}\\.\\d{2}\\.\\d+(?:\\.\\d+)?",
+    "new_route_p0": [
+      "LVM\\s*PV", "pvscan", "B_66030", "LBA\\s*0", "131072", "ssh_agent", "revwatch",
+      "电压故障注入", "fault injection", "CVE-202", "ODIN"
+    ],
+    "supply_chain_risk_p0": [
+      "卡密", "联网激活", "激活码", "授权码", "license key", "付费激活",
+      "NO CLAUDE", "MITNC", "CC BY-NC-SA", "赞赏", "赞助token", "frp", "无鉴权"
+    ],
+    "license_restrictive": ["MITNC", "NO CLAUDE", "source-available", "Proprietary", "CC BY-NC"]
+  },
+  "thresholds": {
+    "discovery_min_stars": 5,
+    "star_surge_24h": 30,
+    "min_notify_priority": "P1",
+    "readme_refresh_hours": 24,
+    "search_per_page": 20
+  },
+  "notification": {
+    "email": {
+      "enabled": false,
+      "smtp_host": "",
+      "smtp_port": 465,
+      "use_ssl": true,
+      "username": "",
+      "password_env": "TESLA_MONITOR_SMTP_PASS",
+      "from": "",
+      "to": []
+    },
+    "telegram": {
+      "enabled": false,
+      "bot_token_env": "TESLA_MONITOR_TG_TOKEN",
+      "chat_id": ""
+    }
+  }
+}

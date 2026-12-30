@@ -1,0 +1,11 @@
+# 本地定时运行示例（crontab -e），按需修改绝对路径
+# 建议设置 GITHUB_TOKEN 以获得 5000 次/小时 API 配额（未认证仅 60 次/小时）
+GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TESLA_MONITOR_SMTP_PASS=
+TESLA_MONITOR_TG_TOKEN=
+
+# 每小时：核心仓 + 关键词发现
+17 * * * * cd /path/to/tesla-root-monitor && GITHUB_TOKEN=$GITHUB_TOKEN /usr/bin/python3 monitor.py >> logs/monitor.log 2>&1
+
+# 每天 09:30：全量生态仓（含 releases/commits）
+30 9 * * * cd /path/to/tesla-root-monitor && GITHUB_TOKEN=$GITHUB_TOKEN /usr/bin/python3 monitor.py --full >> logs/monitor.log 2>&1

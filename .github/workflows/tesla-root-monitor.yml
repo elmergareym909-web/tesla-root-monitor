@@ -1,0 +1,43 @@
+name: Tesla Root Monitor
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: '检查全部生态仓'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 运行监控采集
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TESLA_MONITOR_SMTP_PASS: ${{ secrets.TESLA_MONITOR_SMTP_PASS }}
+          TESLA_MONITOR_TG_TOKEN: ${{ secrets.TESLA_MONITOR_TG_TOKEN }}
+        run: |
+          if [ "${{ inputs.full }}" = "true" ]; then
+            python monitor.py --full
+          else
+            python monitor.py
+          fi
+      - name: 保存基线与报告
+        run: |
+          git config user.name "tesla-root-monitor[bot]"
+          git config user.email "tesla-root-monitor@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update tesla root monitor snapshot"
+            git push
+          fi
