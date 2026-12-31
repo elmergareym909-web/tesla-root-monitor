@@ -28,7 +28,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T04:00:28Z",
       "pushed_at_source": "api",
-      "stars": 436,
+      "stars": 440,
       "license": "NOASSERTION",
       "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
       "archived": false,
@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T04:47:39Z",
       "pushed_at_source": "api",
-      "stars": 390,
+      "stars": 410,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -113,7 +113,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T10:12:11Z",
       "pushed_at_source": "api",
-      "stars": 34,
+      "stars": 35,
       "license": "NOASSERTION",
       "description": "2026.26.300.12 root 实现 — 交互图解 + esp32-lvm-gadget 静态分析（含原始文件）",
       "archived": false,
@@ -140,7 +140,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T08:07:34Z",
       "pushed_at_source": "api",
-      "stars": 72,
+      "stars": 71,
       "license": "NO-LICENSE",
       "description": "tesla-root esp32-lvm-gadget",
       "archived": false,
@@ -162,7 +162,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T01:43:41Z",
       "pushed_at_source": "api",
-      "stars": 86,
+      "stars": 91,
       "license": "MIT",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "archived": false,
@@ -188,7 +188,7 @@
       "tier": "core",
       "pushed_at": "2026-12-29T07:52:24Z",
       "pushed_at_source": "api",
-      "stars": 183,
+      "stars": 185,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
@@ -230,7 +230,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 254,
+      "stars": 255,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -313,7 +313,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-12-30T13:33:17Z",
       "pushed_at_source": "api",
-      "stars": 118,
+      "stars": 119,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
       "archived": false,
@@ -496,7 +496,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-fsd-control": {
-      "stars": 46,
+      "stars": 47,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2026-12-25T04:00:10Z",
@@ -514,7 +514,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "kumamotox/tesla-wifi-hotspot-plaidbox": {
-      "stars": 16,
+      "stars": 17,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-27T01:24:19Z",
@@ -541,7 +541,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-drive-modes-tlssc": {
-      "stars": 21,
+      "stars": 22,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-25T03:27:45Z",
@@ -550,7 +550,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-smart-summon-utils": {
-      "stars": 25,
+      "stars": 26,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-25T03:27:43Z",
@@ -584,6 +584,15 @@
       "created_at": "2026-12-30T15:38:32Z",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "first_seen": "2026-12-30T20:39:17+00:00"
+    },
+    "981773252/tesla-usb-autoinstall": {
+      "stars": 5,
+      "route": "firmware-specific",
+      "query": "\"2026.26.200.11\" tesla",
+      "pushed_at": "2026-12-31T04:29:57Z",
+      "created_at": "2026-12-31T00:22:31Z",
+      "description": "Tesla 离线安装盘制作工具（PlaidBox 改装车机 · 一键自动安装）：旧固件 2026.26.200.11 N-2 扇区方式 + 新固件 2026.26.300.12 LVM 触发方式，Windows/macOS 双击启动、全程离线",
+      "first_seen": "2026-12-31T06:00:24+00:00"
     }
   },
   "firmware": {
@@ -1364,7 +1373,7 @@
       "2026.45.3.1",
       "2026.46.3.2"
     ],
-    "last_check": "2026-12-31T05:04:55+00:00",
+    "last_check": "2026-12-31T06:00:57+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1387,7 +1396,7 @@
       }
     }
   },
-  "run_count": 10,
-  "generated_at": "2026-12-31T05:04:55+00:00",
+  "run_count": 11,
+  "generated_at": "2026-12-31T06:00:57+00:00",
   "baseline": true
 }
