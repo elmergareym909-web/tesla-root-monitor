@@ -1,22 +1,28 @@
 # Tesla 车机 Root 开源生态 · 增量监控报告
 
-- 生成时间：2026-12-30T23:46:38+00:00
+- 生成时间：2026-12-31T01:08:52+00:00
 - 监控仓库：22 个；累计发现：11 个
-- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4916
-- 事件统计：P0 0 · P1 0 · P2 0
+- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4978
+- 事件统计：P0 0 · P1 1 · P2 0
+
+## P1 · 重要变化
+
+| 类型 | 对象 | 标题 | 详情 |
+|---|---|---|---|
+| new_firmware_version | - | [检测到新的特斯拉固件版本](https://www.notateslaapp.com/software-updates/) | 新增: 2026.44.25.16 |
 
 ## 核心仓库快照
 
 | 仓库 | 路线 | 星标 | 许可 | 最新版本 | 最新提交 | 最近推送 |
 |---|---|---:|---|---|---|---|
-| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 417 | NOASSERTION | v1.0.5 | c1b4c1b4 | 2026-12-30 |
-| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 328 | NO-LICENSE | v1.1.6 | c4c24649 | 2026-12-30 |
-| [XiaoMiku01/allplay-tesla](https://github.com/XiaoMiku01/allplay-tesla) | root-dependent | 249 | MIT | - | 3666d48a | 2026-12-30 |
-| [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 166 | AGPL-3.0 | v2.9.2 | ebf95aad | 2026-12-29 |
-| [rapRabbit/esp32-lvm-gadget](https://github.com/rapRabbit/esp32-lvm-gadget) | LVM-PV | 65 | NO-LICENSE | - | 4ab7ead8 | 2026-12-30 |
-| [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 42 | MIT | - | f659147c | 2026-12-30 |
+| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 419 | NOASSERTION | v1.0.5 | c1b4c1b4 | 2026-12-30 |
+| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 341 | NO-LICENSE | v1.1.6 | c4c24649 | 2026-12-30 |
+| [XiaoMiku01/allplay-tesla](https://github.com/XiaoMiku01/allplay-tesla) | root-dependent | 250 | MIT | - | 3666d48a | 2026-12-30 |
+| [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 169 | AGPL-3.0 | v2.9.2 | ebf95aad | 2026-12-29 |
+| [rapRabbit/esp32-lvm-gadget](https://github.com/rapRabbit/esp32-lvm-gadget) | LVM-PV | 68 | NO-LICENSE | - | 4ab7ead8 | 2026-12-30 |
+| [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 50 | MIT | - | f659147c | 2026-12-30 |
 | [AfeiFun/TslaRoot](https://github.com/AfeiFun/TslaRoot) | udev-REMOVE_CMD | 36 | MIT | - | 94236fbe | 2026-12-28 |
-| [Kaiser-DMr/esp32-lvm-gadget-static-analysis](https://github.com/Kaiser-DMr/esp32-lvm-gadget-static-analysis) | LVM-PV | 31 | NOASSERTION | - | 56348050 | 2026-12-30 |
+| [Kaiser-DMr/esp32-lvm-gadget-static-analysis](https://github.com/Kaiser-DMr/esp32-lvm-gadget-static-analysis) | LVM-PV | 32 | NOASSERTION | - | 56348050 | 2026-12-30 |
 | [981773252/tesla-usb-root-mark-panel](https://github.com/981773252/tesla-usb-root-mark-panel) | udev-REMOVE_CMD | 26 | NOASSERTION | v1.0.9 | 1b1912fb | 2026-12-30 |
 | [AfeiFun/MCU2-CarPlay](https://github.com/AfeiFun/MCU2-CarPlay) | root-dependent | 21 | GPL-3.0 | - | 3f905340 | 2026-12-28 |
 | [Kaiser-DMr/Tesla-CMD](https://github.com/Kaiser-DMr/Tesla-CMD) | udev-REMOVE_CMD | 12 | NO-LICENSE | - | f145a7f2 | 2026-12-17 |
@@ -24,7 +30,7 @@
 | [jnuyens/freedomev](https://github.com/jnuyens/freedomev) | mcu1-historical | 202 | GPL-3.0 | - | - | 2019-12-01 |
 | [cn0xroot/Tesla_OS_On_QEMU](https://github.com/cn0xroot/Tesla_OS_On_QEMU) | firmware-research | 181 | GPL-3.0 | - | - | 2026-11-16 |
 | [yizhixiaoheigou/DashPlay](https://github.com/yizhixiaoheigou/DashPlay) | no-root-alternative | 123 | GPL-3.0 | - | - | 2026-11-13 |
-| [DooperJ/MCU2-CarPlay](https://github.com/DooperJ/MCU2-CarPlay) | root-dependent | 110 | GPL-3.0 | - | - | 2026-12-30 |
+| [DooperJ/MCU2-CarPlay](https://github.com/DooperJ/MCU2-CarPlay) | root-dependent | 111 | GPL-3.0 | - | - | 2026-12-30 |
 | [derrickyau9/tsla-infotainment-lab](https://github.com/derrickyau9/tsla-infotainment-lab) | firmware-research | 62 | MIT | - | - | 2026-12-19 |
 | [UnmetDecade/AllPlay](https://github.com/UnmetDecade/AllPlay) | upstream-dependency | 51 | GPL-3.0 | - | - | 2026-11-15 |
 | [AnalyticETH/tesla-security-research](https://github.com/AnalyticETH/tesla-security-research) | cve-research | 17 | MIT | - | - | 2026-05-31 |
@@ -56,7 +62,7 @@
 | 已移除 udev REMOVE_CMD 钩子 | 2026.26.300.12 |
 | 上游确认修复 udev 路径 | 2026.38.5.13 |
 | LVM PV 路径有实机报告 | 2026.26.300.12 |
-| 固件源最新抓取到的版本（2026-12-30） | 2026.44.25.6, 2026.44.25.7, 2026.44.25.8, 2026.44.25.9, 2026.44.26, 2026.44.3.1, 2026.44.3.2, 2026.45.100, 2026.45.100.1, 2026.45.25.2, 2026.45.3.1, 2026.46.3.2 |
+| 固件源最新抓取到的版本（2026-12-31） | 2026.44.25.6, 2026.44.25.7, 2026.44.25.8, 2026.44.25.9, 2026.44.26, 2026.44.3.1, 2026.44.3.2, 2026.45.100, 2026.45.100.1, 2026.45.25.2, 2026.45.3.1, 2026.46.3.2 |
 
 > 关键点：`2026.38.5.13` 仅修复了 udev `REMOVE_CMD` 路径；LVM 恶意 PV 元数据 → LBA0 加载器 → LBA131072 代理是独立技术路线，需分别跟踪。
 
@@ -69,4 +75,4 @@
 - 关注两类供应链风险：公开示例 SSH 私钥被复用、以及仓库新增卡密/联网激活或改为非 OSI 许可。
 
 ---
-生成于 2026-12-30T23:46:38 · Tesla 车机 Root 开源生态监控
+生成于 2026-12-31T01:08:52 · Tesla 车机 Root 开源生态监控

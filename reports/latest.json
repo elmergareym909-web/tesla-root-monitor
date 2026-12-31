@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-30T23:46:38+00:00",
+  "generated_at": "2026-12-31T01:08:52+00:00",
   "baseline": false,
   "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4916,
+  "rate_limit_remaining": 4978,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 11,
-  "events": [],
+  "events": [
+    {
+      "priority": "P1",
+      "type": "new_firmware_version",
+      "repo": "",
+      "title": "检测到新的特斯拉固件版本",
+      "detail": "新增: 2026.44.25.16",
+      "url": "https://www.notateslaapp.com/software-updates/",
+      "time": "2026-12-31T01:08:52+00:00"
+    }
+  ],
   "warnings": [],
   "state": {
     "repos": {
@@ -39,7 +49,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 417,
+        "stars": 419,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -65,7 +75,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T23:17:22Z",
         "pushed_at_source": "api",
-        "stars": 328,
+        "stars": 341,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -124,7 +134,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T10:12:11Z",
         "pushed_at_source": "api",
-        "stars": 31,
+        "stars": 32,
         "license": "NOASSERTION",
         "description": "2026.26.300.12 root 实现 — 交互图解 + esp32-lvm-gadget 静态分析（含原始文件）",
         "archived": false,
@@ -151,7 +161,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T08:07:34Z",
         "pushed_at_source": "api",
-        "stars": 65,
+        "stars": 68,
         "license": "NO-LICENSE",
         "description": "tesla-root esp32-lvm-gadget",
         "archived": false,
@@ -173,7 +183,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T19:29:19Z",
         "pushed_at_source": "api",
-        "stars": 42,
+        "stars": 50,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -199,7 +209,7 @@
         "tier": "core",
         "pushed_at": "2026-12-29T07:52:24Z",
         "pushed_at_source": "api",
-        "stars": 166,
+        "stars": 169,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -241,7 +251,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T02:20:51Z",
         "pushed_at_source": "api",
-        "stars": 249,
+        "stars": 250,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -323,7 +333,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 110,
+        "stars": 111,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -1356,6 +1366,7 @@
         "2026.44.25.11",
         "2026.44.25.12",
         "2026.44.25.15",
+        "2026.44.25.16",
         "2026.44.25.2",
         "2026.44.25.3",
         "2026.44.25.4",
@@ -1373,7 +1384,7 @@
         "2026.45.3.1",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-30T23:46:38+00:00",
+      "last_check": "2026-12-31T01:08:52+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1396,8 +1407,8 @@
         }
       }
     },
-    "run_count": 5,
-    "generated_at": "2026-12-30T23:46:38+00:00",
+    "run_count": 6,
+    "generated_at": "2026-12-31T01:08:52+00:00",
     "baseline": true
   }
 }
