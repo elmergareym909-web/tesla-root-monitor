@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T21:47:36+00:00",
+  "generated_at": "2026-12-31T22:47:28+00:00",
   "baseline": false,
   "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4957,
+  "rate_limit_remaining": 4979,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 13,
@@ -65,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T15:25:29Z",
         "pushed_at_source": "api",
-        "stars": 575,
+        "stars": 577,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -173,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 170,
+        "stars": 171,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -598,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 85,
+        "stars": 88,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-31T10:25:51Z",
@@ -1395,7 +1395,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T21:47:36+00:00",
+      "last_check": "2026-12-31T22:47:28+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1418,8 +1418,8 @@
         }
       }
     },
-    "run_count": 26,
-    "generated_at": "2026-12-31T21:47:36+00:00",
+    "run_count": 27,
+    "generated_at": "2026-12-31T22:47:28+00:00",
     "baseline": true
   }
 }
