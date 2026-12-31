@@ -1,13 +1,41 @@
 {
-  "generated_at": "2026-12-31T04:00:42+00:00",
+  "generated_at": "2026-12-31T05:04:55+00:00",
   "baseline": false,
-  "api_calls": 62,
+  "api_calls": 63,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4981,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 11,
-  "events": [],
+  "events": [
+    {
+      "priority": "P1",
+      "type": "repo_push",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
+      "detail": "pushed_at: 2026-12-31T02:34:06Z → 2026-12-31T04:47:39Z",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
+      "time": "2026-12-31T05:04:04+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_release",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.10",
+      "detail": "修复社区报的「❌ LVM 写盘失败：读不到设备几何信息（/dev/disk4）（进程 euid=0）」： - DiskWriter.geometry 现在依次试三条路并把每条 errno 带出来：open 双节点(/dev/rdiskN 与 /dev/diskN)+DKIOC ioctl → IOKit 读 IOMedia 的 Size/BlockSize（**不 open 节点**，TCC 拒 open 也能拿容量）→ diskutil info -plist。 - 先读几何、读不到才 unmount 重试；挂载中的卷不再挡在读容量这一步。 - 报错带",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.10",
+      "time": "2026-12-31T05:04:05+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_commit",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新提交: SZK01010101010101/tesla-rootssh@78169bf9",
+      "detail": "mac 写盘：几何信息三路回退（ioctl 双节点 → IOKit → diskutil）+ 诊断带 errno",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/78169bf90b7a37ed77f652992bbbcce45face648",
+      "time": "2026-12-31T05:04:05+00:00"
+    }
+  ],
   "warnings": [],
   "state": {
     "repos": {
@@ -39,7 +67,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 430,
+        "stars": 436,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -63,15 +91,15 @@
       "SZK01010101010101/tesla-rootssh": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
-        "pushed_at": "2026-12-31T02:34:06Z",
+        "pushed_at": "2026-12-31T04:47:39Z",
         "pushed_at_source": "api",
-        "stars": 366,
+        "stars": 390,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
         "disabled": false,
-        "latest_release": "v1.1.8",
-        "latest_commit": "f32882ba",
+        "latest_release": "v1.1.10",
+        "latest_commit": "78169bf9",
         "readme_firmware": [
           "2026.26.200.11",
           "2026.26.300.12"
@@ -90,8 +118,8 @@
           "卡密",
           "联网激活"
         ],
-        "readme_hash": "b3fec7a8659c8e55d21251189df6551b4653b9fb0843808ded22543f3480cc90",
-        "last_readme_check": "2026-12-31T02:58:53+00:00"
+        "readme_hash": "1b48687a268a8e9d3ada5acbb95c0aa53db609559847ec212bd440460e72fb45",
+        "last_readme_check": "2026-12-31T05:04:05+00:00"
       },
       "981773252/tesla-usb-root-mark-panel": {
         "route": "udev-REMOVE_CMD",
@@ -173,7 +201,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T01:43:41Z",
         "pushed_at_source": "api",
-        "stars": 77,
+        "stars": 86,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -199,7 +227,7 @@
         "tier": "core",
         "pushed_at": "2026-12-29T07:52:24Z",
         "pushed_at_source": "api",
-        "stars": 180,
+        "stars": 183,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -217,7 +245,7 @@
         "tier": "core",
         "pushed_at": "2026-12-28T06:56:30Z",
         "pushed_at_source": "api",
-        "stars": 36,
+        "stars": 37,
         "license": "MIT",
         "description": "Tesla Intel MCU2 (2026.26.200.11) Root toolkit: USB root, RootSSH, Tailscale remote access, and runtime OTA blocking | Tesla Intel MCU2 车机 Root 工具集：U 盘 Root、RootSSH、Tailscale 远程入口与 OTA 拦截",
         "archived": false,
@@ -264,7 +292,7 @@
         "tier": "core",
         "pushed_at": "2026-12-28T08:02:46Z",
         "pushed_at_source": "api",
-        "stars": 21,
+        "stars": 22,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
         "archived": false,
@@ -324,7 +352,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 117,
+        "stars": 118,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -364,7 +392,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-19T16:58:43Z",
         "pushed_at_source": "api",
-        "stars": 65,
+        "stars": 67,
         "license": "MIT",
         "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
         "archived": false,
@@ -525,7 +553,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "kumamotox/tesla-wifi-hotspot-plaidbox": {
-        "stars": 15,
+        "stars": 16,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-27T01:24:19Z",
@@ -1375,7 +1403,7 @@
         "2026.45.3.1",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T04:00:42+00:00",
+      "last_check": "2026-12-31T05:04:55+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1398,8 +1426,8 @@
         }
       }
     },
-    "run_count": 9,
-    "generated_at": "2026-12-31T04:00:42+00:00",
+    "run_count": 10,
+    "generated_at": "2026-12-31T05:04:55+00:00",
     "baseline": true
   }
 }
