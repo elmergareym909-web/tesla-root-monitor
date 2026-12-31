@@ -28,7 +28,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T04:00:28Z",
       "pushed_at_source": "api",
-      "stars": 440,
+      "stars": 448,
       "license": "NOASSERTION",
       "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
       "archived": false,
@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T04:47:39Z",
       "pushed_at_source": "api",
-      "stars": 410,
+      "stars": 424,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -160,17 +160,18 @@
     "Bruce-Ming/tesla-infoz-usb-lvm-root": {
       "route": "LVM-PV",
       "tier": "core",
-      "pushed_at": "2026-12-31T01:43:41Z",
+      "pushed_at": "2026-12-31T06:45:19Z",
       "pushed_at_source": "api",
-      "stars": 91,
+      "stars": 99,
       "license": "MIT",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "archived": false,
       "disabled": false,
       "latest_release": "v1.0.0",
-      "latest_commit": "0df91f00",
+      "latest_commit": "06c3183f",
       "readme_firmware": [
-        "2026.26.300.12"
+        "2026.26.300.12",
+        "2026.38.6"
       ],
       "readme_routes": [
         "LVM\\s*PV",
@@ -180,15 +181,15 @@
         "131072"
       ],
       "readme_risk": [],
-      "readme_hash": "1c182713cb47ec68e7430ae9c83fadbe6539f5bc3ecb4264116e6164b99ca154",
-      "last_readme_check": "2026-12-31T02:07:03+00:00"
+      "readme_hash": "b117d5201e0753f3e2db0261eae433d0c36c2881b6e29798706e98ebd6a7cb74",
+      "last_readme_check": "2026-12-31T07:21:42+00:00"
     },
     "jiahao2333/PlaidBox": {
       "route": "no-root-alternative",
       "tier": "core",
       "pushed_at": "2026-12-29T07:52:24Z",
       "pushed_at_source": "api",
-      "stars": 185,
+      "stars": 188,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
@@ -230,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 255,
+      "stars": 257,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -313,7 +314,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-12-30T13:33:17Z",
       "pushed_at_source": "api",
-      "stars": 119,
+      "stars": 121,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
       "archived": false,
@@ -514,7 +515,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "kumamotox/tesla-wifi-hotspot-plaidbox": {
-      "stars": 17,
+      "stars": 18,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-27T01:24:19Z",
@@ -541,7 +542,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-drive-modes-tlssc": {
-      "stars": 22,
+      "stars": 23,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-25T03:27:45Z",
@@ -568,7 +569,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-theater-video": {
-      "stars": 12,
+      "stars": 13,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-25T03:27:38Z",
@@ -586,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 5,
+      "stars": 9,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2026-12-31T04:29:57Z",
@@ -1371,9 +1372,10 @@
       "2026.45.100.1",
       "2026.45.25.2",
       "2026.45.3.1",
+      "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2026-12-31T06:00:57+00:00",
+    "last_check": "2026-12-31T07:22:34+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1396,7 +1398,7 @@
       }
     }
   },
-  "run_count": 11,
-  "generated_at": "2026-12-31T06:00:57+00:00",
+  "run_count": 12,
+  "generated_at": "2026-12-31T07:22:34+00:00",
   "baseline": true
 }
