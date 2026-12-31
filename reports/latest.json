@@ -1,32 +1,13 @@
 {
-  "generated_at": "2026-12-31T08:58:09+00:00",
+  "generated_at": "2026-12-31T09:58:01+00:00",
   "baseline": false,
-  "api_calls": 63,
+  "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4979,
+  "rate_limit_remaining": 4989,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 12,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "AfeiFun/MCU2-CarPlay",
-      "title": "仓库有新推送: AfeiFun/MCU2-CarPlay",
-      "detail": "pushed_at: 2026-12-28T08:02:46Z → 2026-12-31T08:10:18Z",
-      "url": "https://github.com/AfeiFun/MCU2-CarPlay",
-      "time": "2026-12-31T08:57:24+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "AfeiFun/MCU2-CarPlay",
-      "title": "新提交: AfeiFun/MCU2-CarPlay@bd496a1d",
-      "detail": "docs: README 增加 Mac 副屏实拍动图，并说明镜像时的 9:41 状态栏",
-      "url": "https://github.com/AfeiFun/MCU2-CarPlay/commit/bd496a1decc16c941f336d13dab803f92123cd02",
-      "time": "2026-12-31T08:57:25+00:00"
-    }
-  ],
+  "events": [],
   "warnings": [],
   "state": {
     "repos": {
@@ -58,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 456,
+        "stars": 460,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -84,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T04:47:39Z",
         "pushed_at_source": "api",
-        "stars": 444,
+        "stars": 455,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -117,7 +98,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T19:17:23Z",
         "pushed_at_source": "api",
-        "stars": 26,
+        "stars": 28,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
@@ -170,7 +151,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T08:07:34Z",
         "pushed_at_source": "api",
-        "stars": 71,
+        "stars": 70,
         "license": "NO-LICENSE",
         "description": "tesla-root esp32-lvm-gadget",
         "archived": false,
@@ -192,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 113,
+        "stars": 119,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -237,7 +218,7 @@
         "tier": "core",
         "pushed_at": "2026-12-28T06:56:30Z",
         "pushed_at_source": "api",
-        "stars": 37,
+        "stars": 39,
         "license": "MIT",
         "description": "Tesla Intel MCU2 (2026.26.200.11) Root toolkit: USB root, RootSSH, Tailscale remote access, and runtime OTA blocking | Tesla Intel MCU2 车机 Root 工具集：U 盘 Root、RootSSH、Tailscale 远程入口与 OTA 拦截",
         "archived": false,
@@ -261,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 262,
+        "stars": 264,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -527,7 +508,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-fsd-control": {
-        "stars": 47,
+        "stars": 48,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-25T04:00:10Z",
@@ -617,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 20,
+        "stars": 24,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-31T04:29:57Z",
@@ -1405,7 +1386,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T08:58:09+00:00",
+      "last_check": "2026-12-31T09:58:01+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1428,8 +1409,8 @@
         }
       }
     },
-    "run_count": 13,
-    "generated_at": "2026-12-31T08:58:09+00:00",
+    "run_count": 14,
+    "generated_at": "2026-12-31T09:58:01+00:00",
     "baseline": true
   }
 }
