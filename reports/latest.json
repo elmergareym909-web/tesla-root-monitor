@@ -1,41 +1,13 @@
 {
-  "generated_at": "2026-12-31T11:52:24+00:00",
+  "generated_at": "2026-12-31T13:04:33+00:00",
   "baseline": false,
-  "api_calls": 63,
+  "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4980,
+  "rate_limit_remaining": 4982,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 12,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "981773252/tesla-usb-root-mark-panel",
-      "title": "仓库有新推送: 981773252/tesla-usb-root-mark-panel",
-      "detail": "pushed_at: 2026-12-31T10:55:38Z → 2026-12-31T11:42:55Z",
-      "url": "https://github.com/981773252/tesla-usb-root-mark-panel",
-      "time": "2026-12-31T11:51:36+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_release",
-      "repo": "981773252/tesla-usb-root-mark-panel",
-      "title": "新版本发布: 981773252/tesla-usb-root-mark-panel v1.0.10",
-      "detail": "## 🆕 v1.0.10 · 车辆模型升级 ARC 10 V2（新车型）+ 分车型安装框 + 每款仅 3 张预览图  ### 1. 换成全新的 ARC 10 V2 模型（旧版全部删除） - 上架 ARC 10 V2 离线模型：**Model Y 10 款 + Model 3 10 款**（赤鲨 R9 碳翼仿赛、沙暴 MX 越野、黑爵 C8 长叉巡航、海鹞 FX、银隼 P4、玄翼 NX、熔岩 V12、极光 LM、海魂 GT、金锋 GP，版本 0.95）。 - 安装时会**自动清理旧版 ARC 10 残留**（旧的 20 款模型目录、旧清单、旧预览图、旧订阅",
-      "url": "https://github.com/981773252/tesla-usb-root-mark-panel/releases/tag/v1.0.10",
-      "time": "2026-12-31T11:51:36+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "981773252/tesla-usb-root-mark-panel",
-      "title": "新提交: 981773252/tesla-usb-root-mark-panel@b93f58bb",
-      "detail": "修正 root 隧道同步触发序列（先下载 fixip.new 校验成功再替换执行）",
-      "url": "https://github.com/981773252/tesla-usb-root-mark-panel/commit/b93f58bbf50bbc19cd78b80af435ffa86ac07a23",
-      "time": "2026-12-31T11:51:36+00:00"
-    }
-  ],
+  "events": [],
   "warnings": [],
   "state": {
     "repos": {
@@ -93,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T04:47:39Z",
         "pushed_at_source": "api",
-        "stars": 479,
+        "stars": 493,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -126,7 +98,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T11:42:55Z",
         "pushed_at_source": "api",
-        "stars": 32,
+        "stars": 33,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
@@ -179,7 +151,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T08:07:34Z",
         "pushed_at_source": "api",
-        "stars": 70,
+        "stars": 71,
         "license": "NO-LICENSE",
         "description": "tesla-root esp32-lvm-gadget",
         "archived": false,
@@ -201,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 132,
+        "stars": 139,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -228,7 +200,7 @@
         "tier": "core",
         "pushed_at": "2026-12-29T07:52:24Z",
         "pushed_at_source": "api",
-        "stars": 194,
+        "stars": 197,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -270,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 266,
+        "stars": 269,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -293,7 +265,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T08:10:18Z",
         "pushed_at_source": "api",
-        "stars": 25,
+        "stars": 27,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
         "archived": false,
@@ -353,7 +325,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 124,
+        "stars": 125,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -393,7 +365,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-19T16:58:43Z",
         "pushed_at_source": "api",
-        "stars": 68,
+        "stars": 69,
         "license": "MIT",
         "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
         "archived": false,
@@ -536,7 +508,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-fsd-control": {
-        "stars": 48,
+        "stars": 49,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-25T04:00:10Z",
@@ -581,7 +553,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-drive-modes-tlssc": {
-        "stars": 24,
+        "stars": 25,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-25T03:27:45Z",
@@ -626,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 31,
+        "stars": 34,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-31T10:25:51Z",
@@ -1414,7 +1386,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T11:52:24+00:00",
+      "last_check": "2026-12-31T13:04:33+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1437,8 +1409,8 @@
         }
       }
     },
-    "run_count": 16,
-    "generated_at": "2026-12-31T11:52:24+00:00",
+    "run_count": 17,
+    "generated_at": "2026-12-31T13:04:33+00:00",
     "baseline": true
   }
 }

@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T04:47:39Z",
       "pushed_at_source": "api",
-      "stars": 479,
+      "stars": 493,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -87,7 +87,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T11:42:55Z",
       "pushed_at_source": "api",
-      "stars": 32,
+      "stars": 33,
       "license": "NOASSERTION",
       "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
       "archived": false,
@@ -140,7 +140,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T08:07:34Z",
       "pushed_at_source": "api",
-      "stars": 70,
+      "stars": 71,
       "license": "NO-LICENSE",
       "description": "tesla-root esp32-lvm-gadget",
       "archived": false,
@@ -162,7 +162,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T06:45:19Z",
       "pushed_at_source": "api",
-      "stars": 132,
+      "stars": 139,
       "license": "MIT",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "archived": false,
@@ -189,7 +189,7 @@
       "tier": "core",
       "pushed_at": "2026-12-29T07:52:24Z",
       "pushed_at_source": "api",
-      "stars": 194,
+      "stars": 197,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
@@ -231,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 266,
+      "stars": 269,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -254,7 +254,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T08:10:18Z",
       "pushed_at_source": "api",
-      "stars": 25,
+      "stars": 27,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
       "archived": false,
@@ -314,7 +314,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-12-30T13:33:17Z",
       "pushed_at_source": "api",
-      "stars": 124,
+      "stars": 125,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
       "archived": false,
@@ -354,7 +354,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-12-19T16:58:43Z",
       "pushed_at_source": "api",
-      "stars": 68,
+      "stars": 69,
       "license": "MIT",
       "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
       "archived": false,
@@ -497,7 +497,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-fsd-control": {
-      "stars": 48,
+      "stars": 49,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2026-12-25T04:00:10Z",
@@ -542,7 +542,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-drive-modes-tlssc": {
-      "stars": 24,
+      "stars": 25,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-25T03:27:45Z",
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 31,
+      "stars": 34,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2026-12-31T10:25:51Z",
@@ -1375,7 +1375,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2026-12-31T11:52:24+00:00",
+    "last_check": "2026-12-31T13:04:33+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1398,7 +1398,7 @@
       }
     }
   },
-  "run_count": 16,
-  "generated_at": "2026-12-31T11:52:24+00:00",
+  "run_count": 17,
+  "generated_at": "2026-12-31T13:04:33+00:00",
   "baseline": true
 }
