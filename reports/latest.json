@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T07:22:34+00:00",
+  "generated_at": "2026-12-31T08:58:09+00:00",
   "baseline": false,
   "api_calls": 63,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4979,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 12,
@@ -11,38 +11,20 @@
     {
       "priority": "P1",
       "type": "repo_push",
-      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "title": "仓库有新推送: Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "detail": "pushed_at: 2026-12-31T01:43:41Z → 2026-12-31T06:45:19Z",
-      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "time": "2026-12-31T07:21:40+00:00"
+      "repo": "AfeiFun/MCU2-CarPlay",
+      "title": "仓库有新推送: AfeiFun/MCU2-CarPlay",
+      "detail": "pushed_at: 2026-12-28T08:02:46Z → 2026-12-31T08:10:18Z",
+      "url": "https://github.com/AfeiFun/MCU2-CarPlay",
+      "time": "2026-12-31T08:57:24+00:00"
     },
     {
       "priority": "P1",
       "type": "new_commit",
-      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "title": "新提交: Bruce-Ming/tesla-infoz-usb-lvm-root@06c3183f",
-      "detail": "docs: note user report for 2026.38.6 AMD HW4",
-      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root/commit/06c3183fa174586a0ce200c985203e8dbe1580af",
-      "time": "2026-12-31T07:21:41+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "firmware_mention",
-      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "title": "README 出现固件版本: Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "detail": "新增版本: 2026.38.6",
-      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "time": "2026-12-31T07:21:42+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_firmware_version",
-      "repo": "",
-      "title": "检测到新的特斯拉固件版本",
-      "detail": "新增: 2026.46.25.4",
-      "url": "https://www.notateslaapp.com/software-updates/",
-      "time": "2026-12-31T07:22:34+00:00"
+      "repo": "AfeiFun/MCU2-CarPlay",
+      "title": "新提交: AfeiFun/MCU2-CarPlay@bd496a1d",
+      "detail": "docs: README 增加 Mac 副屏实拍动图，并说明镜像时的 9:41 状态栏",
+      "url": "https://github.com/AfeiFun/MCU2-CarPlay/commit/bd496a1decc16c941f336d13dab803f92123cd02",
+      "time": "2026-12-31T08:57:25+00:00"
     }
   ],
   "warnings": [],
@@ -76,7 +58,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 448,
+        "stars": 456,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -102,7 +84,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T04:47:39Z",
         "pushed_at_source": "api",
-        "stars": 424,
+        "stars": 444,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -210,7 +192,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 99,
+        "stars": 113,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -237,7 +219,7 @@
         "tier": "core",
         "pushed_at": "2026-12-29T07:52:24Z",
         "pushed_at_source": "api",
-        "stars": 188,
+        "stars": 191,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -279,7 +261,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 257,
+        "stars": 262,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -300,7 +282,7 @@
       "AfeiFun/MCU2-CarPlay": {
         "route": "root-dependent",
         "tier": "core",
-        "pushed_at": "2026-12-28T08:02:46Z",
+        "pushed_at": "2026-12-31T08:10:18Z",
         "pushed_at_source": "api",
         "stars": 22,
         "license": "GPL-3.0",
@@ -308,14 +290,14 @@
         "archived": false,
         "disabled": false,
         "latest_release": null,
-        "latest_commit": "3f905340",
+        "latest_commit": "bd496a1d",
         "readme_firmware": [
           "2026.26.200.11"
         ],
         "readme_routes": [],
         "readme_risk": [],
-        "readme_hash": "ba290d1c913bff8e7197083ffa7548b358faf8ec638f30d59142f2ae6a67899e",
-        "last_readme_check": "2026-12-30T19:12:19+00:00"
+        "readme_hash": "695d0873f1cc58356953b33ff4708a6bb90aebe0dc2f3c88145229cf0869d1b8",
+        "last_readme_check": "2026-12-31T08:57:25+00:00"
       },
       "zhygyy/MCU2-CarPlay": {
         "route": "root-dependent",
@@ -362,7 +344,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 121,
+        "stars": 124,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -402,7 +384,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-19T16:58:43Z",
         "pushed_at_source": "api",
-        "stars": 67,
+        "stars": 68,
         "license": "MIT",
         "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
         "archived": false,
@@ -536,7 +518,7 @@
     },
     "discovered": {
       "zzctines/tesla-infoz-webcam-unlock": {
-        "stars": 7,
+        "stars": 8,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-29T02:22:43Z",
@@ -590,7 +572,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-drive-modes-tlssc": {
-        "stars": 23,
+        "stars": 24,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-25T03:27:45Z",
@@ -635,7 +617,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 9,
+        "stars": 20,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-31T04:29:57Z",
@@ -1423,7 +1405,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T07:22:34+00:00",
+      "last_check": "2026-12-31T08:58:09+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1446,8 +1428,8 @@
         }
       }
     },
-    "run_count": 12,
-    "generated_at": "2026-12-31T07:22:34+00:00",
+    "run_count": 13,
+    "generated_at": "2026-12-31T08:58:09+00:00",
     "baseline": true
   }
 }
