@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T15:25:29Z",
       "pushed_at_source": "api",
-      "stars": 570,
+      "stars": 575,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -189,7 +189,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T15:44:04Z",
       "pushed_at_source": "api",
-      "stars": 211,
+      "stars": 212,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
@@ -488,7 +488,7 @@
   },
   "discovered": {
     "zzctines/tesla-infoz-webcam-unlock": {
-      "stars": 8,
+      "stars": 9,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2026-12-29T02:22:43Z",
@@ -1384,7 +1384,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2026-12-31T20:50:42+00:00",
+    "last_check": "2026-12-31T21:47:36+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1407,7 +1407,7 @@
       }
     }
   },
-  "run_count": 25,
-  "generated_at": "2026-12-31T20:50:42+00:00",
+  "run_count": 26,
+  "generated_at": "2026-12-31T21:47:36+00:00",
   "baseline": true
 }
