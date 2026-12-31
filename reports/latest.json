@@ -1,21 +1,93 @@
 {
-  "generated_at": "2026-12-31T01:08:52+00:00",
+  "generated_at": "2026-12-31T02:07:56+00:00",
   "baseline": false,
-  "api_calls": 62,
+  "api_calls": 65,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4956,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 11,
   "events": [
     {
       "priority": "P1",
-      "type": "new_firmware_version",
-      "repo": "",
-      "title": "检测到新的特斯拉固件版本",
-      "detail": "新增: 2026.44.25.16",
-      "url": "https://www.notateslaapp.com/software-updates/",
-      "time": "2026-12-31T01:08:52+00:00"
+      "type": "repo_push",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
+      "detail": "pushed_at: 2026-12-30T23:17:22Z → 2026-12-31T01:42:53Z",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
+      "time": "2026-12-31T02:06:57+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_release",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.7",
+      "detail": "- 合并 PR #25（birdmichael）：补丁副本迁到 `/home/tesla/car-menu`（`/var/car-menu` 会被清理轮次删掉）+ 副本 SHA 指纹校验（OTA 后旧副本失效不误挂）+ SR 重跑清理旧副本 + 一键恢复改为「全部改完统一重启一次」（`all_skipped` / `warnings` 汇总） - 合并 PR #22（fsd-cn 完整适配）：SR 方案 A + 阶段 1/2 + 剩余 19 条 + M3 车道平滑（`lane_smooth_data.py`）；界面「路口鸟瞰（本构建跳过）」按构建能力自适",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.7",
+      "time": "2026-12-31T02:06:57+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_commit",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新提交: SZK01010101010101/tesla-rootssh@c926305b",
+      "detail": "300.12: 适配 Atom(Intel MCU2) 车机的 LVM 触发盘（pe 调参 + CRC 重算）",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/c926305be350b9564f14c54be9259211e61ff05d",
+      "time": "2026-12-31T02:06:57+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "repo_push",
+      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
+      "title": "仓库有新推送: Bruce-Ming/tesla-infoz-usb-lvm-root",
+      "detail": "pushed_at: 2026-12-30T19:29:19Z → 2026-12-31T01:43:41Z",
+      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root",
+      "time": "2026-12-31T02:07:02+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_release",
+      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
+      "title": "新版本发布: Bruce-Ming/tesla-infoz-usb-lvm-root v1.0.0",
+      "detail": "# Tesla INFOZ USB LVM Root + PlaidBox 预构建镜像  对应提交 `c5f7acd`（`main` 分支）。  ## 下载镜像  | 文件 | 平台 | 状态 | 说明 | |---|---|---|---| | `plaidbox_install.img.gz` | AMD Ryzen INFOZ (2026.26.300.12) | ✅ 实车已验证 | 提权 + 离线安装 PlaidBox v2.9.9 | | `root_verify.img.gz` | AMD Ryzen INFOZ | ✅ 实车已验证 | 仅验",
+      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root/releases/tag/v1.0.0",
+      "time": "2026-12-31T02:07:02+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_commit",
+      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
+      "title": "新提交: Bruce-Ming/tesla-infoz-usb-lvm-root@0df91f00",
+      "detail": "docs(en): document v1.0.0 release assets, prebuilt images and Atom profile",
+      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root/commit/0df91f00fc3dc7b4a53ccdc50afdb7162e1f97ca",
+      "time": "2026-12-31T02:07:03+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "repo_push",
+      "repo": "XiaoMiku01/allplay-tesla",
+      "title": "仓库有新推送: XiaoMiku01/allplay-tesla",
+      "detail": "pushed_at: 2026-12-30T02:20:51Z → 2026-12-31T02:03:01Z",
+      "url": "https://github.com/XiaoMiku01/allplay-tesla",
+      "time": "2026-12-31T02:07:06+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_commit",
+      "repo": "XiaoMiku01/allplay-tesla",
+      "title": "新提交: XiaoMiku01/allplay-tesla@37a2c252",
+      "detail": "增加 2026.26.300.12 构建配置",
+      "url": "https://github.com/XiaoMiku01/allplay-tesla/commit/37a2c252d840e28352871c3efb234a0bc4ae3c9b",
+      "time": "2026-12-31T02:07:07+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "firmware_mention",
+      "repo": "XiaoMiku01/allplay-tesla",
+      "title": "README 出现固件版本: XiaoMiku01/allplay-tesla",
+      "detail": "新增版本: 2026.26.300.12",
+      "url": "https://github.com/XiaoMiku01/allplay-tesla",
+      "time": "2026-12-31T02:07:07+00:00"
     }
   ],
   "warnings": [],
@@ -49,7 +121,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 419,
+        "stars": 421,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -73,15 +145,15 @@
       "SZK01010101010101/tesla-rootssh": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
-        "pushed_at": "2026-12-30T23:17:22Z",
+        "pushed_at": "2026-12-31T01:42:53Z",
         "pushed_at_source": "api",
-        "stars": 341,
+        "stars": 352,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
         "disabled": false,
-        "latest_release": "v1.1.6",
-        "latest_commit": "c4c24649",
+        "latest_release": "v1.1.7",
+        "latest_commit": "c926305b",
         "readme_firmware": [
           "2026.26.200.11",
           "2026.26.300.12"
@@ -100,8 +172,8 @@
           "卡密",
           "联网激活"
         ],
-        "readme_hash": "83c6a3f1678e655405e0cc8a7d4bae22ff65ff99094d62a4b70b8cc868a20d22",
-        "last_readme_check": "2026-12-30T23:35:35+00:00"
+        "readme_hash": "89bc3218685b12fe3906724173564160805ee9ef5f2f701043be35d52d5b88b8",
+        "last_readme_check": "2026-12-31T02:06:58+00:00"
       },
       "981773252/tesla-usb-root-mark-panel": {
         "route": "udev-REMOVE_CMD",
@@ -134,7 +206,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T10:12:11Z",
         "pushed_at_source": "api",
-        "stars": 32,
+        "stars": 33,
         "license": "NOASSERTION",
         "description": "2026.26.300.12 root 实现 — 交互图解 + esp32-lvm-gadget 静态分析（含原始文件）",
         "archived": false,
@@ -161,7 +233,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T08:07:34Z",
         "pushed_at_source": "api",
-        "stars": 68,
+        "stars": 70,
         "license": "NO-LICENSE",
         "description": "tesla-root esp32-lvm-gadget",
         "archived": false,
@@ -181,15 +253,15 @@
       "Bruce-Ming/tesla-infoz-usb-lvm-root": {
         "route": "LVM-PV",
         "tier": "core",
-        "pushed_at": "2026-12-30T19:29:19Z",
+        "pushed_at": "2026-12-31T01:43:41Z",
         "pushed_at_source": "api",
-        "stars": 50,
+        "stars": 63,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
         "disabled": false,
-        "latest_release": null,
-        "latest_commit": "f659147c",
+        "latest_release": "v1.0.0",
+        "latest_commit": "0df91f00",
         "readme_firmware": [
           "2026.26.300.12"
         ],
@@ -201,15 +273,15 @@
           "131072"
         ],
         "readme_risk": [],
-        "readme_hash": "1c03e1584074fda264228e8bf853b203940adc31a16ef1176986620efd025552",
-        "last_readme_check": "2026-12-30T23:35:38+00:00"
+        "readme_hash": "1c182713cb47ec68e7430ae9c83fadbe6539f5bc3ecb4264116e6164b99ca154",
+        "last_readme_check": "2026-12-31T02:07:03+00:00"
       },
       "jiahao2333/PlaidBox": {
         "route": "no-root-alternative",
         "tier": "core",
         "pushed_at": "2026-12-29T07:52:24Z",
         "pushed_at_source": "api",
-        "stars": 169,
+        "stars": 170,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -249,24 +321,25 @@
       "XiaoMiku01/allplay-tesla": {
         "route": "root-dependent",
         "tier": "core",
-        "pushed_at": "2026-12-30T02:20:51Z",
+        "pushed_at": "2026-12-31T02:03:01Z",
         "pushed_at_source": "api",
-        "stars": 250,
+        "stars": 251,
         "license": "MIT",
         "description": "",
         "archived": false,
         "disabled": false,
         "latest_release": null,
-        "latest_commit": "3666d48a",
+        "latest_commit": "37a2c252",
         "readme_firmware": [
-          "2026.26.200.11"
+          "2026.26.200.11",
+          "2026.26.300.12"
         ],
         "readme_routes": [
           "ODIN"
         ],
         "readme_risk": [],
-        "readme_hash": "4c67ca67461e60954174612fa4c216924df709f718716ece49a0b51326380253",
-        "last_readme_check": "2026-12-30T19:12:16+00:00"
+        "readme_hash": "ad997278945e8d9c255c90104ee6e725276709d42fe12cf923228d9087e5995b",
+        "last_readme_check": "2026-12-31T02:07:07+00:00"
       },
       "AfeiFun/MCU2-CarPlay": {
         "route": "root-dependent",
@@ -333,7 +406,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 111,
+        "stars": 113,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -353,7 +426,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-11-16T09:26:15Z",
         "pushed_at_source": "api",
-        "stars": 181,
+        "stars": 182,
         "license": "GPL-3.0",
         "description": "Run Tesla OS On QEMU",
         "archived": false,
@@ -373,7 +446,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-19T16:58:43Z",
         "pushed_at_source": "api",
-        "stars": 62,
+        "stars": 64,
         "license": "MIT",
         "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
         "archived": false,
@@ -1384,7 +1457,7 @@
         "2026.45.3.1",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T01:08:52+00:00",
+      "last_check": "2026-12-31T02:07:56+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1407,8 +1480,8 @@
         }
       }
     },
-    "run_count": 6,
-    "generated_at": "2026-12-31T01:08:52+00:00",
+    "run_count": 7,
+    "generated_at": "2026-12-31T02:07:56+00:00",
     "baseline": true
   }
 }
