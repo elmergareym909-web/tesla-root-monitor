@@ -1,24 +1,24 @@
 # Tesla 车机 Root 开源生态 · 增量监控报告
 
-- 生成时间：2026-12-31T16:58:32+00:00
+- 生成时间：2026-12-31T17:53:46+00:00
 - 监控仓库：22 个；累计发现：13 个
-- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4978
+- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4956
 - 事件统计：P0 0 · P1 0 · P2 0
 
 ## 核心仓库快照
 
 | 仓库 | 路线 | 星标 | 许可 | 最新版本 | 最新提交 | 最近推送 |
 |---|---|---:|---|---|---|---|
-| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 545 | NO-LICENSE | v1.1.11 | d245ffa3 | 2026-12-31 |
-| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 480 | NOASSERTION | v1.0.5 | c1b4c1b4 | 2026-12-30 |
+| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 555 | NO-LICENSE | v1.1.11 | d245ffa3 | 2026-12-31 |
+| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 481 | NOASSERTION | v1.0.5 | c1b4c1b4 | 2026-12-30 |
 | [XiaoMiku01/allplay-tesla](https://github.com/XiaoMiku01/allplay-tesla) | root-dependent | 281 | MIT | - | 37a2c252 | 2026-12-31 |
-| [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 209 | AGPL-3.0 | v2.9.2 | 7ebac3cf | 2026-12-31 |
-| [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 158 | MIT | v1.0.0 | 06c3183f | 2026-12-31 |
+| [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 210 | AGPL-3.0 | v2.9.2 | 7ebac3cf | 2026-12-31 |
+| [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 164 | MIT | v1.0.0 | 06c3183f | 2026-12-31 |
 | [rapRabbit/esp32-lvm-gadget](https://github.com/rapRabbit/esp32-lvm-gadget) | LVM-PV | 73 | NO-LICENSE | - | 4ab7ead8 | 2026-12-30 |
+| [981773252/tesla-usb-root-mark-panel](https://github.com/981773252/tesla-usb-root-mark-panel) | udev-REMOVE_CMD | 41 | NOASSERTION | v1.0.10 | 2ea9bd53 | 2026-12-31 |
 | [AfeiFun/TslaRoot](https://github.com/AfeiFun/TslaRoot) | udev-REMOVE_CMD | 41 | MIT | - | 94236fbe | 2026-12-28 |
-| [981773252/tesla-usb-root-mark-panel](https://github.com/981773252/tesla-usb-root-mark-panel) | udev-REMOVE_CMD | 40 | NOASSERTION | v1.0.10 | 2ea9bd53 | 2026-12-31 |
 | [Kaiser-DMr/esp32-lvm-gadget-static-analysis](https://github.com/Kaiser-DMr/esp32-lvm-gadget-static-analysis) | LVM-PV | 38 | NOASSERTION | - | 56348050 | 2026-12-30 |
-| [AfeiFun/MCU2-CarPlay](https://github.com/AfeiFun/MCU2-CarPlay) | root-dependent | 30 | GPL-3.0 | - | bd496a1d | 2026-12-31 |
+| [AfeiFun/MCU2-CarPlay](https://github.com/AfeiFun/MCU2-CarPlay) | root-dependent | 31 | GPL-3.0 | - | bd496a1d | 2026-12-31 |
 | [Kaiser-DMr/Tesla-CMD](https://github.com/Kaiser-DMr/Tesla-CMD) | udev-REMOVE_CMD | 12 | NO-LICENSE | - | f145a7f2 | 2026-12-17 |
 | [zhygyy/MCU2-CarPlay](https://github.com/zhygyy/MCU2-CarPlay) | root-dependent | 10 | GPL-3.0 | - | aeba6fbd | 2026-12-26 |
 | [jnuyens/freedomev](https://github.com/jnuyens/freedomev) | mcu1-historical | 202 | GPL-3.0 | - | - | 2019-12-01 |
@@ -36,7 +36,7 @@
 
 | 仓库 | 路线 | 星标 | 首次发现 | 描述 |
 |---|---|---:|---|---|
-| [981773252/tesla-usb-autoinstall](https://github.com/981773252/tesla-usb-autoinstall) | firmware-specific | 69 | 2026-12-31 | Tesla 离线安装盘制作工具（PlaidBox 改装车机 · 一键自动安装）：旧固件 2026.26.200.11 N-2 扇区方式 + 新固件 2026.26.300.12 LVM 触发方式，Windows/macOS 双击启动、全程离 |
+| [981773252/tesla-usb-autoinstall](https://github.com/981773252/tesla-usb-autoinstall) | firmware-specific | 78 | 2026-12-31 | Tesla 离线安装盘制作工具（PlaidBox 改装车机 · 一键自动安装）：旧固件 2026.26.200.11 N-2 扇区方式 + 新固件 2026.26.300.12 LVM 触发方式，Windows/macOS 双击启动、全程离 |
 | [zzctines/tesla-infoz-fsd-control](https://github.com/zzctines/tesla-infoz-fsd-control) | firmware-specific | 51 | 2026-12-30 | Tesla INFOZ 2026.26.200.11 - open FSD control authority (libQtCarGUI patch) |
 | [bruce-ming/tesla-infoz-usb-lvm-root](https://github.com/bruce-ming/tesla-infoz-usb-lvm-root) | firmware-specific | 27 | 2026-12-30 | Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling |
 | [zzctines/tesla-infoz-smart-summon-utils](https://github.com/zzctines/tesla-infoz-smart-summon-utils) | firmware-patch | 26 | 2026-12-30 | Tesla INFOZ - smart summon 1000m leash + config-change no auto-restart (GUI/Utils patch) |
@@ -71,4 +71,4 @@
 - 关注两类供应链风险：公开示例 SSH 私钥被复用、以及仓库新增卡密/联网激活或改为非 OSI 许可。
 
 ---
-生成于 2026-12-31T16:58:32 · Tesla 车机 Root 开源生态监控
+生成于 2026-12-31T17:53:46 · Tesla 车机 Root 开源生态监控
