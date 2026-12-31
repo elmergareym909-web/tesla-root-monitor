@@ -1,50 +1,13 @@
 {
-  "generated_at": "2026-12-31T02:59:42+00:00",
+  "generated_at": "2026-12-31T04:00:42+00:00",
   "baseline": false,
-  "api_calls": 64,
+  "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4981,
+  "rate_limit_remaining": 4978,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 11,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
-      "detail": "pushed_at: 2026-12-31T01:42:53Z → 2026-12-31T02:34:06Z",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
-      "time": "2026-12-31T02:58:52+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_release",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.8",
-      "detail": "- 新增 `esp32/`：ESP32-S3 无线 LVM gadget（USB 大容量存储 + Wi-Fi AP + HTTP 遥测），移植自 Kaiser-DMr 的 esp32-lvm-gadget，改动两处：   - blob 改为按芯片两份：`usb_blob_amd.h` / `usb_blob_atom.h`（`lvm_usb.py --emit-esp32-headers` 生成，sha 与 U 盘方案的两个 blob 逐字节一致），sketch 顶部 `#define G_CHIP_ATOM 0/1` 切芯片（社区那份 atom ske",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.8",
-      "time": "2026-12-31T02:58:52+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新提交: SZK01010101010101/tesla-rootssh@f32882ba",
-      "detail": "接入 ESP32-S3 LVM gadget（AMD/Atom 双 blob）+ inspect 增加 ran 命中地标",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/f32882bab780f8adfa03f4110617f424b717d974",
-      "time": "2026-12-31T02:58:52+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "XiaoMiku01/allplay-tesla",
-      "title": "仓库有新推送: XiaoMiku01/allplay-tesla",
-      "detail": "pushed_at: 2026-12-31T02:03:01Z → 2026-12-31T02:39:23Z",
-      "url": "https://github.com/XiaoMiku01/allplay-tesla",
-      "time": "2026-12-31T02:58:58+00:00"
-    }
-  ],
+  "events": [],
   "warnings": [],
   "state": {
     "repos": {
@@ -76,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 423,
+        "stars": 430,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -102,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:34:06Z",
         "pushed_at_source": "api",
-        "stars": 360,
+        "stars": 366,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -188,7 +151,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T08:07:34Z",
         "pushed_at_source": "api",
-        "stars": 71,
+        "stars": 72,
         "license": "NO-LICENSE",
         "description": "tesla-root esp32-lvm-gadget",
         "archived": false,
@@ -210,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T01:43:41Z",
         "pushed_at_source": "api",
-        "stars": 70,
+        "stars": 77,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -236,7 +199,7 @@
         "tier": "core",
         "pushed_at": "2026-12-29T07:52:24Z",
         "pushed_at_source": "api",
-        "stars": 173,
+        "stars": 180,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -278,7 +241,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 252,
+        "stars": 254,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -361,7 +324,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 116,
+        "stars": 117,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -401,7 +364,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-19T16:58:43Z",
         "pushed_at_source": "api",
-        "stars": 64,
+        "stars": 65,
         "license": "MIT",
         "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
         "archived": false,
@@ -1412,7 +1375,7 @@
         "2026.45.3.1",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T02:59:42+00:00",
+      "last_check": "2026-12-31T04:00:42+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1435,8 +1398,8 @@
         }
       }
     },
-    "run_count": 8,
-    "generated_at": "2026-12-31T02:59:42+00:00",
+    "run_count": 9,
+    "generated_at": "2026-12-31T04:00:42+00:00",
     "baseline": true
   }
 }
