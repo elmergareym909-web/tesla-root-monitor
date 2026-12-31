@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T19:52:36+00:00",
+  "generated_at": "2026-12-31T20:50:42+00:00",
   "baseline": false,
-  "api_calls": 75,
+  "api_calls": 65,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4960,
+  "rate_limit_remaining": 4973,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 13,
@@ -65,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T15:25:29Z",
         "pushed_at_source": "api",
-        "stars": 569,
+        "stars": 570,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -242,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 283,
+        "stars": 284,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -365,7 +365,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-19T16:58:43Z",
         "pushed_at_source": "api",
-        "stars": 69,
+        "stars": 70,
         "license": "MIT",
         "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
         "archived": false,
@@ -453,7 +453,7 @@
         "readme_routes": [],
         "readme_risk": [],
         "readme_hash": "3d847be8927129c41d66ea1ac35472e1ce43747ca90a2e72d8786091e76b532f",
-        "last_readme_check": "2026-12-30T20:38:51+00:00"
+        "last_readme_check": "2026-12-31T20:50:00+00:00"
       },
       "AnalyticETH/tesla-security-research": {
         "route": "cve-research",
@@ -476,7 +476,7 @@
         ],
         "readme_risk": [],
         "readme_hash": "0d052ba34e4aebec438653cb7e10dee71c9eb7ebbf10cf4b0fa05b7aeacb64e2",
-        "last_readme_check": "2026-12-30T20:38:53+00:00"
+        "last_readme_check": "2026-12-31T20:50:00+00:00"
       },
       "yizhixiaoheigou/DashPlay": {
         "route": "no-root-alternative",
@@ -494,7 +494,7 @@
         "readme_routes": [],
         "readme_risk": [],
         "readme_hash": "700da81bc17aca4166c1b02939509d26ad8b7d9dc4232483f066623d471939a7",
-        "last_readme_check": "2026-12-30T20:38:54+00:00"
+        "last_readme_check": "2026-12-31T20:50:01+00:00"
       }
     },
     "discovered": {
@@ -598,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 82,
+        "stars": 85,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-31T10:25:51Z",
@@ -1395,7 +1395,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T19:52:36+00:00",
+      "last_check": "2026-12-31T20:50:42+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1418,8 +1418,8 @@
         }
       }
     },
-    "run_count": 24,
-    "generated_at": "2026-12-31T19:52:36+00:00",
+    "run_count": 25,
+    "generated_at": "2026-12-31T20:50:42+00:00",
     "baseline": true
   }
 }
