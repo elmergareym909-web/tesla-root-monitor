@@ -28,7 +28,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T04:00:28Z",
       "pushed_at_source": "api",
-      "stars": 473,
+      "stars": 478,
       "license": "NOASSERTION",
       "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
       "archived": false,
@@ -52,15 +52,15 @@
     "SZK01010101010101/tesla-rootssh": {
       "route": "udev-REMOVE_CMD",
       "tier": "core",
-      "pushed_at": "2026-12-31T13:31:48Z",
+      "pushed_at": "2026-12-31T15:25:29Z",
       "pushed_at_source": "api",
-      "stars": 517,
+      "stars": 536,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
       "disabled": false,
-      "latest_release": "v1.1.10",
-      "latest_commit": "e03c40a8",
+      "latest_release": "v1.1.11",
+      "latest_commit": "d245ffa3",
       "readme_firmware": [
         "2026.26.200.11",
         "2026.26.300.12"
@@ -79,15 +79,15 @@
         "卡密",
         "联网激活"
       ],
-      "readme_hash": "1e57dd9886ce0f620b6e8f39c342134b865a464d118f95960650e1879c268bb4",
-      "last_readme_check": "2026-12-31T14:06:45+00:00"
+      "readme_hash": "5f9cd1de1925b85f0c06645366a5b444c230e2fd2915f09b9fa14fc1f6980b69",
+      "last_readme_check": "2026-12-31T15:55:47+00:00"
     },
     "981773252/tesla-usb-root-mark-panel": {
       "route": "udev-REMOVE_CMD",
       "tier": "core",
       "pushed_at": "2026-12-31T13:36:54Z",
       "pushed_at_source": "api",
-      "stars": 37,
+      "stars": 39,
       "license": "NOASSERTION",
       "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
       "archived": false,
@@ -162,7 +162,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T06:45:19Z",
       "pushed_at_source": "api",
-      "stars": 149,
+      "stars": 155,
       "license": "MIT",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "archived": false,
@@ -187,20 +187,20 @@
     "jiahao2333/PlaidBox": {
       "route": "no-root-alternative",
       "tier": "core",
-      "pushed_at": "2026-12-29T07:52:24Z",
+      "pushed_at": "2026-12-31T15:44:04Z",
       "pushed_at_source": "api",
-      "stars": 203,
+      "stars": 206,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
       "disabled": false,
       "latest_release": "v2.9.2",
-      "latest_commit": "ebf95aad",
+      "latest_commit": "7ebac3cf",
       "readme_firmware": [],
       "readme_routes": [],
       "readme_risk": [],
-      "readme_hash": "8a498b1eff4155371dcaa6e2c3b2558bd0f5317f81b927e20d7905940f289a86",
-      "last_readme_check": "2026-12-30T19:12:11+00:00"
+      "readme_hash": "8716b2dd0de6b9cfa782445074b294806124e36ab125abbd6761195f6d02dbd2",
+      "last_readme_check": "2026-12-31T15:55:52+00:00"
     },
     "AfeiFun/TslaRoot": {
       "route": "udev-REMOVE_CMD",
@@ -231,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 272,
+      "stars": 276,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -314,7 +314,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-12-30T13:33:17Z",
       "pushed_at_source": "api",
-      "stars": 129,
+      "stars": 130,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
       "archived": false,
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 56,
+      "stars": 65,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2026-12-31T10:25:51Z",
@@ -1384,7 +1384,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2026-12-31T15:00:09+00:00",
+    "last_check": "2026-12-31T15:56:39+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1407,7 +1407,7 @@
       }
     }
   },
-  "run_count": 19,
-  "generated_at": "2026-12-31T15:00:09+00:00",
+  "run_count": 20,
+  "generated_at": "2026-12-31T15:56:39+00:00",
   "baseline": true
 }

@@ -1,13 +1,59 @@
 {
-  "generated_at": "2026-12-31T15:00:09+00:00",
+  "generated_at": "2026-12-31T15:56:39+00:00",
   "baseline": false,
-  "api_calls": 62,
+  "api_calls": 64,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4956,
+  "rate_limit_remaining": 4980,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 13,
-  "events": [],
+  "events": [
+    {
+      "priority": "P1",
+      "type": "repo_push",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
+      "detail": "pushed_at: 2026-12-31T13:31:48Z → 2026-12-31T15:25:29Z",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
+      "time": "2026-12-31T15:55:47+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_release",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.11",
+      "detail": "**密钥变更（必读）**：仓库 / 发布物不再携带 `id_tesla` / `id_rev` / `host_rev_key`，改由本机首次运行时 `sshkey.py` 用 `ssh-keygen -t ed25519` 生成（mac `~/Library/Application Support/TeslaRootSSH/ssh/`，win `%APPDATA%\\TeslaRootSSH\\ssh\\`），下发给车机的只有公钥 + 新的 `id_rev`。`sshd_tesla.conf` 的 `ListenAddress` 收到 `127.0.0.1`",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.11",
+      "time": "2026-12-31T15:55:47+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_commit",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新提交: SZK01010101010101/tesla-rootssh@d245ffa3",
+      "detail": "sign.sh 加可执行位（git 里是 100644，克隆后 build.sh 找不到可执行文件会退回 ad-hoc 签名、TCC 授权每次更新都失效）",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/d245ffa3c4b3b395f732d6e194a021d7c473e70f",
+      "time": "2026-12-31T15:55:47+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "repo_push",
+      "repo": "jiahao2333/PlaidBox",
+      "title": "仓库有新推送: jiahao2333/PlaidBox",
+      "detail": "pushed_at: 2026-12-29T07:52:24Z → 2026-12-31T15:44:04Z",
+      "url": "https://github.com/jiahao2333/PlaidBox",
+      "time": "2026-12-31T15:55:51+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_commit",
+      "repo": "jiahao2333/PlaidBox",
+      "title": "新提交: jiahao2333/PlaidBox@7ebac3cf",
+      "detail": "feat(core): v2.10.0 silent background self-update, zh/en i18n, Intel mrb->ice profile & USB PLAIDBOX_RESET recovery (#4, #6)",
+      "url": "https://github.com/jiahao2333/PlaidBox/commit/7ebac3cf8eb165e19ee148f186927fd72cc5a471",
+      "time": "2026-12-31T15:55:52+00:00"
+    }
+  ],
   "warnings": [],
   "state": {
     "repos": {
@@ -39,7 +85,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 473,
+        "stars": 478,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -63,15 +109,15 @@
       "SZK01010101010101/tesla-rootssh": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
-        "pushed_at": "2026-12-31T13:31:48Z",
+        "pushed_at": "2026-12-31T15:25:29Z",
         "pushed_at_source": "api",
-        "stars": 517,
+        "stars": 536,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
         "disabled": false,
-        "latest_release": "v1.1.10",
-        "latest_commit": "e03c40a8",
+        "latest_release": "v1.1.11",
+        "latest_commit": "d245ffa3",
         "readme_firmware": [
           "2026.26.200.11",
           "2026.26.300.12"
@@ -90,15 +136,15 @@
           "卡密",
           "联网激活"
         ],
-        "readme_hash": "1e57dd9886ce0f620b6e8f39c342134b865a464d118f95960650e1879c268bb4",
-        "last_readme_check": "2026-12-31T14:06:45+00:00"
+        "readme_hash": "5f9cd1de1925b85f0c06645366a5b444c230e2fd2915f09b9fa14fc1f6980b69",
+        "last_readme_check": "2026-12-31T15:55:47+00:00"
       },
       "981773252/tesla-usb-root-mark-panel": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
         "pushed_at": "2026-12-31T13:36:54Z",
         "pushed_at_source": "api",
-        "stars": 37,
+        "stars": 39,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
@@ -173,7 +219,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 149,
+        "stars": 155,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -198,20 +244,20 @@
       "jiahao2333/PlaidBox": {
         "route": "no-root-alternative",
         "tier": "core",
-        "pushed_at": "2026-12-29T07:52:24Z",
+        "pushed_at": "2026-12-31T15:44:04Z",
         "pushed_at_source": "api",
-        "stars": 203,
+        "stars": 206,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
         "disabled": false,
         "latest_release": "v2.9.2",
-        "latest_commit": "ebf95aad",
+        "latest_commit": "7ebac3cf",
         "readme_firmware": [],
         "readme_routes": [],
         "readme_risk": [],
-        "readme_hash": "8a498b1eff4155371dcaa6e2c3b2558bd0f5317f81b927e20d7905940f289a86",
-        "last_readme_check": "2026-12-30T19:12:11+00:00"
+        "readme_hash": "8716b2dd0de6b9cfa782445074b294806124e36ab125abbd6761195f6d02dbd2",
+        "last_readme_check": "2026-12-31T15:55:52+00:00"
       },
       "AfeiFun/TslaRoot": {
         "route": "udev-REMOVE_CMD",
@@ -242,7 +288,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 272,
+        "stars": 276,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -325,7 +371,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 129,
+        "stars": 130,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -598,7 +644,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 56,
+        "stars": 65,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-31T10:25:51Z",
@@ -1395,7 +1441,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2026-12-31T15:00:09+00:00",
+      "last_check": "2026-12-31T15:56:39+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1418,8 +1464,8 @@
         }
       }
     },
-    "run_count": 19,
-    "generated_at": "2026-12-31T15:00:09+00:00",
+    "run_count": 20,
+    "generated_at": "2026-12-31T15:56:39+00:00",
     "baseline": true
   }
 }
