@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T09:57:32+00:00",
+  "generated_at": "2027-01-01T10:55:51+00:00",
   "baseline": false,
-  "api_calls": 64,
+  "api_calls": 63,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4960,
+  "rate_limit_remaining": 4978,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 16,
@@ -11,47 +11,29 @@
     {
       "priority": "P1",
       "type": "repo_push",
-      "repo": "Kaiser-DMr/Tesla-USB-Root",
-      "title": "仓库有新推送: Kaiser-DMr/Tesla-USB-Root",
-      "detail": "pushed_at: 2026-12-30T04:00:28Z → 2027-01-01T09:38:05Z",
-      "url": "https://github.com/Kaiser-DMr/Tesla-USB-Root",
-      "time": "2027-01-01T09:56:41+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "Kaiser-DMr/Tesla-USB-Root",
-      "title": "新提交: Kaiser-DMr/Tesla-USB-Root@ad963d52",
-      "detail": "fix: align Surge Tesla module with CN API config",
-      "url": "https://github.com/Kaiser-DMr/Tesla-USB-Root/commit/ad963d5273d4790aa664a678c97dff0211412754",
-      "time": "2027-01-01T09:56:41+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "repo_push",
       "repo": "SZK01010101010101/tesla-rootssh",
       "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
-      "detail": "pushed_at: 2027-01-01T06:16:05Z → 2027-01-01T09:23:52Z",
+      "detail": "pushed_at: 2027-01-01T09:23:52Z → 2027-01-01T10:04:14Z",
       "url": "https://github.com/SZK01010101010101/tesla-rootssh",
-      "time": "2027-01-01T09:56:42+00:00"
+      "time": "2027-01-01T10:54:56+00:00"
     },
     {
       "priority": "P1",
       "type": "new_release",
       "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.13",
-      "detail": "**修复（升级必看）** - **「已是 root 仍 Operation not permitted」写盘失败**：根因是 App 自己把日志 / `fixip.sh` / `job.txt` / `remote/` / `*.out` 写进了 `Contents/Resources/scripts/` → 代码签名封条被写坏（`codesign --verify --deep --strict` 报 `a sealed resource is missing or invalid`）→ macOS TCC 不再认「完全磁盘访问」勾选 → osascr",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.13",
-      "time": "2027-01-01T09:56:42+00:00"
+      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.14",
+      "detail": "**修复（合并 PR #52，作者 @imraywang）** - **「LVM 盘检查」PermissionError**：`inspectLVM()` 原先以普通用户跑 `lvm_usb.py --inspect`，而 `/dev/rdiskN` 是 `root:operator 640`（open 必 `PermissionError: [Errno 1] Operation not permitted`）。现在和同页「扇区检查 / 恢复原扇区」一致，走 `osascript ... with administrator privileges` 提",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.14",
+      "time": "2027-01-01T10:54:56+00:00"
     },
     {
       "priority": "P1",
       "type": "new_commit",
       "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新提交: SZK01010101010101/tesla-rootssh@bbdcdaf0",
-      "detail": "v1.1.13：运行期文件移出 App 包（修「已是 root 仍 Operation not permitted」）+ 移除豆包控车页",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/bbdcdaf04902dc8eb89a0b5597b3e7ef9d372849",
-      "time": "2027-01-01T09:56:42+00:00"
+      "title": "新提交: SZK01010101010101/tesla-rootssh@40558825",
+      "detail": "PR #52 回归测试：LVM 盘检查提权 + Root SSH 私钥路径引号",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/405588255341c304a6165eda9dfe0adab933ea6b",
+      "time": "2027-01-01T10:54:56+00:00"
     }
   ],
   "warnings": [],
@@ -85,7 +67,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 515,
+        "stars": 516,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -109,15 +91,15 @@
       "SZK01010101010101/tesla-rootssh": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
-        "pushed_at": "2027-01-01T09:23:52Z",
+        "pushed_at": "2027-01-01T10:04:14Z",
         "pushed_at_source": "api",
-        "stars": 679,
+        "stars": 685,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
         "disabled": false,
-        "latest_release": "v1.1.13",
-        "latest_commit": "bbdcdaf0",
+        "latest_release": "v1.1.14",
+        "latest_commit": "40558825",
         "readme_firmware": [
           "2026.26.200.11",
           "2026.26.300.12"
@@ -137,14 +119,14 @@
           "联网激活"
         ],
         "readme_hash": "84973d658729902834cbe1bbaf490011769ef8adafcc9d472f7e9d0a5819cff7",
-        "last_readme_check": "2027-01-01T09:56:42+00:00"
+        "last_readme_check": "2027-01-01T10:54:56+00:00"
       },
       "981773252/tesla-usb-root-mark-panel": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
         "pushed_at": "2027-01-01T08:32:53Z",
         "pushed_at_source": "api",
-        "stars": 54,
+        "stars": 56,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
@@ -170,7 +152,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T10:12:11Z",
         "pushed_at_source": "api",
-        "stars": 38,
+        "stars": 37,
         "license": "NOASSERTION",
         "description": "2026.26.300.12 root 实现 — 交互图解 + esp32-lvm-gadget 静态分析（含原始文件）",
         "archived": false,
@@ -219,7 +201,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 200,
+        "stars": 205,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -246,7 +228,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T15:44:04Z",
         "pushed_at_source": "api",
-        "stars": 235,
+        "stars": 237,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -288,7 +270,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 298,
+        "stars": 299,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -371,7 +353,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 144,
+        "stars": 145,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -644,7 +626,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 174,
+        "stars": 179,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T06:06:50Z",
@@ -662,7 +644,7 @@
         "first_seen": "2026-12-31T14:07:11+00:00"
       },
       "aa8673045-lang/tesla-infoz-30012-revive": {
-        "stars": 8,
+        "stars": 9,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T06:21:03Z",
@@ -680,7 +662,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 23,
+        "stars": 29,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2026-12-31T15:39:14Z",
@@ -1468,7 +1450,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-01T09:57:32+00:00",
+      "last_check": "2027-01-01T10:55:51+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1491,8 +1473,8 @@
         }
       }
     },
-    "run_count": 36,
-    "generated_at": "2027-01-01T09:57:32+00:00",
+    "run_count": 37,
+    "generated_at": "2027-01-01T10:55:51+00:00",
     "baseline": true
   }
 }
