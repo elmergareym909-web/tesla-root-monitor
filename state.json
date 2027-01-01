@@ -5,7 +5,7 @@
       "tier": "core",
       "pushed_at": "2026-12-17T01:56:25Z",
       "pushed_at_source": "api",
-      "stars": 13,
+      "stars": 14,
       "license": "NO-LICENSE",
       "description": "Tesla firmware audit and fixed-marker USB command-path research notes.",
       "archived": false,
@@ -28,7 +28,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T09:38:05Z",
       "pushed_at_source": "api",
-      "stars": 536,
+      "stars": 538,
       "license": "NOASSERTION",
       "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
       "archived": false,
@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T10:04:14Z",
       "pushed_at_source": "api",
-      "stars": 730,
+      "stars": 735,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -87,7 +87,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T11:59:43Z",
       "pushed_at_source": "api",
-      "stars": 78,
+      "stars": 80,
       "license": "NOASSERTION",
       "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
       "archived": false,
@@ -140,7 +140,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T08:07:34Z",
       "pushed_at_source": "api",
-      "stars": 73,
+      "stars": 74,
       "license": "NO-LICENSE",
       "description": "tesla-root esp32-lvm-gadget",
       "archived": false,
@@ -162,7 +162,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T06:45:19Z",
       "pushed_at_source": "api",
-      "stars": 223,
+      "stars": 224,
       "license": "MIT",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "archived": false,
@@ -231,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 320,
+      "stars": 321,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -334,7 +334,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-11-16T09:26:15Z",
       "pushed_at_source": "api",
-      "stars": 184,
+      "stars": 185,
       "license": "GPL-3.0",
       "description": "Run Tesla OS On QEMU",
       "archived": false,
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 236,
+      "stars": 241,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2027-01-01T12:54:29Z",
@@ -623,7 +623,7 @@
       "first_seen": "2027-01-01T02:57:53+00:00"
     },
     "emo666/tesla-30012-oneclick-root": {
-      "stars": 51,
+      "stars": 52,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2027-01-01T15:10:34Z",
@@ -632,7 +632,7 @@
       "first_seen": "2027-01-01T02:57:56+00:00"
     },
     "emo666/tesla-20011-oneclick-root": {
-      "stars": 7,
+      "stars": 8,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2027-01-01T15:10:37Z",
@@ -1429,7 +1429,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2027-01-01T17:44:26+00:00",
+    "last_check": "2027-01-01T18:57:26+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1452,7 +1452,7 @@
       }
     }
   },
-  "run_count": 44,
-  "generated_at": "2027-01-01T17:44:26+00:00",
+  "run_count": 45,
+  "generated_at": "2027-01-01T18:57:26+00:00",
   "baseline": true
 }
