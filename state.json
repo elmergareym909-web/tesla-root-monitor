@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T10:04:14Z",
       "pushed_at_source": "api",
-      "stars": 737,
+      "stars": 738,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -442,7 +442,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "3d847be8927129c41d66ea1ac35472e1ce43747ca90a2e72d8786091e76b532f",
-      "last_readme_check": "2026-12-31T20:50:00+00:00"
+      "last_readme_check": "2027-01-01T21:44:41+00:00"
     },
     "AnalyticETH/tesla-security-research": {
       "route": "cve-research",
@@ -465,7 +465,7 @@
       ],
       "readme_risk": [],
       "readme_hash": "0d052ba34e4aebec438653cb7e10dee71c9eb7ebbf10cf4b0fa05b7aeacb64e2",
-      "last_readme_check": "2026-12-31T20:50:00+00:00"
+      "last_readme_check": "2027-01-01T21:44:41+00:00"
     },
     "yizhixiaoheigou/DashPlay": {
       "route": "no-root-alternative",
@@ -483,7 +483,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "700da81bc17aca4166c1b02939509d26ad8b7d9dc4232483f066623d471939a7",
-      "last_readme_check": "2026-12-31T20:50:01+00:00"
+      "last_readme_check": "2027-01-01T21:44:42+00:00"
     }
   },
   "discovered": {
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 244,
+      "stars": 245,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2027-01-01T12:54:29Z",
@@ -623,7 +623,7 @@
       "first_seen": "2027-01-01T02:57:53+00:00"
     },
     "emo666/tesla-30012-oneclick-root": {
-      "stars": 53,
+      "stars": 55,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2027-01-01T15:10:34Z",
@@ -740,7 +740,6 @@
       "2020.48.10",
       "2020.48.12",
       "2020.48.12.1",
-      "2020.48.25",
       "2020.48.26",
       "2020.48.30",
       "2020.48.30.1",
@@ -1430,7 +1429,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2027-01-01T20:50:29+00:00",
+    "last_check": "2027-01-01T21:45:21+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1453,7 +1452,7 @@
       }
     }
   },
-  "run_count": 47,
-  "generated_at": "2027-01-01T20:50:29+00:00",
+  "run_count": 48,
+  "generated_at": "2027-01-01T21:45:21+00:00",
   "baseline": true
 }
