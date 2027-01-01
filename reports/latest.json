@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T22:45:38+00:00",
+  "generated_at": "2027-01-01T23:44:27+00:00",
   "baseline": false,
   "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4958,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 18,
@@ -39,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 540,
+        "stars": 542,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -65,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T10:04:14Z",
         "pushed_at_source": "api",
-        "stars": 741,
+        "stars": 742,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -242,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 324,
+        "stars": 325,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -325,7 +325,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 156,
+        "stars": 157,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -616,7 +616,7 @@
         "first_seen": "2026-12-31T14:07:11+00:00"
       },
       "aa8673045-lang/tesla-infoz-30012-revive": {
-        "stars": 11,
+        "stars": 12,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T06:21:03Z",
@@ -634,7 +634,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 56,
+        "stars": 57,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T15:10:34Z",
@@ -1440,7 +1440,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-01T22:45:38+00:00",
+      "last_check": "2027-01-01T23:44:27+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1463,8 +1463,8 @@
         }
       }
     },
-    "run_count": 49,
-    "generated_at": "2027-01-01T22:45:38+00:00",
+    "run_count": 50,
+    "generated_at": "2027-01-01T23:44:27+00:00",
     "baseline": true
   }
 }
