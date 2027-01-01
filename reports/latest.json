@@ -1,13 +1,23 @@
 {
-  "generated_at": "2027-01-01T18:57:26+00:00",
+  "generated_at": "2027-01-01T19:52:16+00:00",
   "baseline": false,
   "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4979,
+  "rate_limit_remaining": 4958,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 18,
-  "events": [],
+  "events": [
+    {
+      "priority": "P1",
+      "type": "new_firmware_version",
+      "repo": "",
+      "title": "检测到新的特斯拉固件版本",
+      "detail": "新增: 2020.48.25",
+      "url": "https://www.notateslaapp.com/software-updates/",
+      "time": "2027-01-01T19:52:16+00:00"
+    }
+  ],
   "warnings": [],
   "state": {
     "repos": {
@@ -65,7 +75,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T10:04:14Z",
         "pushed_at_source": "api",
-        "stars": 735,
+        "stars": 736,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -242,7 +252,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 321,
+        "stars": 322,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -265,7 +275,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T08:10:18Z",
         "pushed_at_source": "api",
-        "stars": 55,
+        "stars": 56,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
         "archived": false,
@@ -325,7 +335,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 155,
+        "stars": 156,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -526,7 +536,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "kumamotox/tesla-wifi-hotspot-plaidbox": {
-        "stars": 19,
+        "stars": 20,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2027-01-01T04:45:41Z",
@@ -598,7 +608,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 241,
+        "stars": 243,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T12:54:29Z",
@@ -751,6 +761,7 @@
         "2020.48.10",
         "2020.48.12",
         "2020.48.12.1",
+        "2020.48.25",
         "2020.48.26",
         "2020.48.30",
         "2020.48.30.1",
@@ -1440,7 +1451,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-01T18:57:26+00:00",
+      "last_check": "2027-01-01T19:52:16+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1463,8 +1474,8 @@
         }
       }
     },
-    "run_count": 45,
-    "generated_at": "2027-01-01T18:57:26+00:00",
+    "run_count": 46,
+    "generated_at": "2027-01-01T19:52:16+00:00",
     "baseline": true
   }
 }
