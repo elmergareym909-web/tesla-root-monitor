@@ -21,7 +21,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "fba509e41c0bfe80fde5ef60b5f809ff8d4128fa9e8164f7bcd331ff0cd37228",
-      "last_readme_check": "2026-12-31T19:51:44+00:00"
+      "last_readme_check": "2027-01-01T20:49:36+00:00"
     },
     "Kaiser-DMr/Tesla-USB-Root": {
       "route": "udev-REMOVE_CMD",
@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T10:04:14Z",
       "pushed_at_source": "api",
-      "stars": 736,
+      "stars": 737,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -87,7 +87,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T11:59:43Z",
       "pushed_at_source": "api",
-      "stars": 80,
+      "stars": 81,
       "license": "NOASSERTION",
       "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
       "archived": false,
@@ -133,7 +133,7 @@
         "无鉴权"
       ],
       "readme_hash": "213377efbcbb76e236586a41e8a3b90c7705e37124946fd640ab16f69aa3fa20",
-      "last_readme_check": "2026-12-31T19:51:48+00:00"
+      "last_readme_check": "2027-01-01T20:49:39+00:00"
     },
     "rapRabbit/esp32-lvm-gadget": {
       "route": "LVM-PV",
@@ -155,7 +155,7 @@
       ],
       "readme_risk": [],
       "readme_hash": "04b39d4824add38a4083b1b3a94f5221baa99c3842a991ebbd0b3310ffee7549",
-      "last_readme_check": "2026-12-31T19:51:48+00:00"
+      "last_readme_check": "2027-01-01T20:49:40+00:00"
     },
     "Bruce-Ming/tesla-infoz-usb-lvm-root": {
       "route": "LVM-PV",
@@ -224,14 +224,14 @@
         "MITNC"
       ],
       "readme_hash": "9581d6c535b72d907ecb21009830944506b5020b673ec0540da3d07d0d77db8d",
-      "last_readme_check": "2026-12-31T19:51:51+00:00"
+      "last_readme_check": "2027-01-01T20:49:43+00:00"
     },
     "XiaoMiku01/allplay-tesla": {
       "route": "root-dependent",
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 322,
+      "stars": 323,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -254,7 +254,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T08:10:18Z",
       "pushed_at_source": "api",
-      "stars": 56,
+      "stars": 57,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
       "archived": false,
@@ -287,7 +287,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "91755f7e83c5cfa3e202ba9528fdd509d397114dec02a93d73329247667352ed",
-      "last_readme_check": "2026-12-31T19:51:53+00:00"
+      "last_readme_check": "2027-01-01T20:49:45+00:00"
     },
     "AfeiFun/MCU2-Hongguo": {
       "route": "root-dependent",
@@ -307,7 +307,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "635f2073ccaed237c07ababb097788d54618e7df2e63da3118f2f6a24aacb032",
-      "last_readme_check": "2026-12-31T19:51:54+00:00"
+      "last_readme_check": "2027-01-01T20:49:46+00:00"
     },
     "DooperJ/MCU2-CarPlay": {
       "route": "root-dependent",
@@ -327,7 +327,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "a3945b8c9dcaa0ecaa85461afcaa7c47601460a412e98863e458f375f28bf895",
-      "last_readme_check": "2026-12-31T19:51:54+00:00"
+      "last_readme_check": "2027-01-01T20:49:46+00:00"
     },
     "cn0xroot/Tesla_OS_On_QEMU": {
       "route": "firmware-research",
@@ -347,7 +347,7 @@
       ],
       "readme_risk": [],
       "readme_hash": "26a82480e525414d8a92bb688550d913d36f232196a4485dfcbc5105522b6518",
-      "last_readme_check": "2026-12-31T19:51:55+00:00"
+      "last_readme_check": "2027-01-01T20:49:47+00:00"
     },
     "derrickyau9/tsla-infotainment-lab": {
       "route": "firmware-research",
@@ -365,7 +365,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "9508b85bea6cb2b2f38e8a0c868fd7f43b560217c932039c4d9bfa6571f0baed",
-      "last_readme_check": "2026-12-31T19:51:55+00:00"
+      "last_readme_check": "2027-01-01T20:49:47+00:00"
     },
     "UnmetDecade/AllPlay": {
       "route": "upstream-dependency",
@@ -383,7 +383,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "c84d07a072b87f6006ea0797a92557fa3600f318acf3cc298c625ede5b96322b",
-      "last_readme_check": "2026-12-31T19:51:56+00:00"
+      "last_readme_check": "2027-01-01T20:49:48+00:00"
     },
     "LukeNL/tesla-mcu1-u-boot": {
       "route": "mcu1-historical",
@@ -403,7 +403,7 @@
       ],
       "readme_risk": [],
       "readme_hash": "b32dc8579b258db7927b4d7e94c5f1663eb92c9e704873c23f7093c68a417151",
-      "last_readme_check": "2026-12-31T19:51:56+00:00"
+      "last_readme_check": "2027-01-01T20:49:49+00:00"
     },
     "Jagganaut/tesla": {
       "route": "mcu1-historical",
@@ -421,7 +421,7 @@
       "readme_routes": [],
       "readme_risk": [],
       "readme_hash": "3862f82d8a9d2318c6456116a2756dfac626cc2bc91b174e0cce52ef04f0bd87",
-      "last_readme_check": "2026-12-31T19:51:57+00:00"
+      "last_readme_check": "2027-01-01T20:49:49+00:00"
     },
     "jnuyens/freedomev": {
       "route": "mcu1-historical",
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 243,
+      "stars": 244,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2027-01-01T12:54:29Z",
@@ -623,7 +623,7 @@
       "first_seen": "2027-01-01T02:57:53+00:00"
     },
     "emo666/tesla-30012-oneclick-root": {
-      "stars": 52,
+      "stars": 53,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2027-01-01T15:10:34Z",
@@ -1430,7 +1430,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2027-01-01T19:52:16+00:00",
+    "last_check": "2027-01-01T20:50:29+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1453,7 +1453,7 @@
       }
     }
   },
-  "run_count": 46,
-  "generated_at": "2027-01-01T19:52:16+00:00",
+  "run_count": 47,
+  "generated_at": "2027-01-01T20:50:29+00:00",
   "baseline": true
 }
