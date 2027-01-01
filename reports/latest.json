@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T07:23:55+00:00",
+  "generated_at": "2027-01-01T08:59:00+00:00",
   "baseline": false,
-  "api_calls": 65,
+  "api_calls": 64,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4979,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 16,
@@ -11,56 +11,29 @@
     {
       "priority": "P1",
       "type": "repo_push",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
-      "detail": "pushed_at: 2026-12-31T15:25:29Z → 2027-01-01T06:16:05Z",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
-      "time": "2027-01-01T07:23:00+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_release",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.12",
-      "detail": "**修复（升级必看）** - **#46 装完新版连不上 2200**：`rev_ssh_server.py` 改为比对 `key.public_data`（wire 上的公钥不带注释），不再拿 `export_public_key()` 文本逐字节比 —— 本机 `sshkey.py -C id_rev` 生成的公钥带 `id_rev` 注释，旧写法恒 False。mac / win 同步。 - **#48 / #47 / #45 / #38 / #21 补丁装不进、反复重启**：`summon` 组加 `legacy_new` —— v1.1.11 ",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.12",
-      "time": "2027-01-01T07:23:00+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新提交: SZK01010101010101/tesla-rootssh@8e36186a",
-      "detail": "修 #46 / #47 / #48 连环：公钥比对去注释、summon 旧 1000m 兼容、哨兵叠层与 noelon 旧桩清理",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/8e36186ad43ebd91559f8ceb5896a759e387a41e",
-      "time": "2027-01-01T07:23:01+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "repo_push",
       "repo": "981773252/tesla-usb-root-mark-panel",
       "title": "仓库有新推送: 981773252/tesla-usb-root-mark-panel",
-      "detail": "pushed_at: 2026-12-31T13:36:54Z → 2027-01-01T07:18:45Z",
+      "detail": "pushed_at: 2027-01-01T07:18:45Z → 2027-01-01T08:32:53Z",
       "url": "https://github.com/981773252/tesla-usb-root-mark-panel",
-      "time": "2027-01-01T07:23:01+00:00"
+      "time": "2027-01-01T08:58:05+00:00"
     },
     {
       "priority": "P1",
       "type": "new_release",
       "repo": "981773252/tesla-usb-root-mark-panel",
-      "title": "新版本发布: 981773252/tesla-usb-root-mark-panel v1.0.15",
-      "detail": "# Tesla Mark Panel v1.0.15 · EAP 启用/豆包启用加二次确认（在线工具同步更新）  ## 更新内容 - **「启用 EAP」加二次确认弹窗**（③ 应用与快捷开关 / ⑥ Mark 优化 两处共用）：点「启用 EAP」先弹确认框，说明会写 sdv 开关、起 eap-keepalive 常驻（每 5 秒核对 VAPI_autopilot 被抹回会自动重写）、在 `/home/tesla/fixip.sh` 挂开机自启钩子，AMD 300.12 还会给 libQtCarUtils 打重启补丁；确认后才真正执行。 - **「启用豆",
-      "url": "https://github.com/981773252/tesla-usb-root-mark-panel/releases/tag/v1.0.15",
-      "time": "2027-01-01T07:23:02+00:00"
+      "title": "新版本发布: 981773252/tesla-usb-root-mark-panel v1.0.17",
+      "detail": "# Tesla Mark Panel v1.0.17 · EU 解锁 / TLSSC / 变道 MadMax + 自动泊车增强  参考 **06066060606060/Advanced-eap-eu-unlock**（CAN 注入固件 V2.6.0）和 **baicyber/P4can-No-Reboot**， 把「无注入硬件、纯软件 sdv 开关法」能实现的功能全部做成 EAP 增强开关，随 keepalive 持续保持。  > 该参考库是通过 CAN A（Body）/ CAN B（Chassis）向 `0x3FD`、`0x3F8`、`0x331`、",
+      "url": "https://github.com/981773252/tesla-usb-root-mark-panel/releases/tag/v1.0.17",
+      "time": "2027-01-01T08:58:05+00:00"
     },
     {
       "priority": "P1",
       "type": "new_commit",
       "repo": "981773252/tesla-usb-root-mark-panel",
-      "title": "新提交: 981773252/tesla-usb-root-mark-panel@f55b2a17",
-      "detail": "v1.0.15: EAP 启用 / 豆包启用加二次确认（Mark 优化页与 EAP 辅助同步）",
-      "url": "https://github.com/981773252/tesla-usb-root-mark-panel/commit/f55b2a175c367c95ff0e19812c0afc13ae75eab4",
-      "time": "2027-01-01T07:23:02+00:00"
+      "title": "新提交: 981773252/tesla-usb-root-mark-panel@b12e92f2",
+      "detail": "v1.0.17: EU 解锁 / TLSSC / 变道 MadMax + 自动泊车 AP 包级别增强（sdv 等价项）",
+      "url": "https://github.com/981773252/tesla-usb-root-mark-panel/commit/b12e92f2e5bf487413691f24a56afb84ecb77bfe",
+      "time": "2027-01-01T08:58:05+00:00"
     }
   ],
   "warnings": [],
@@ -94,7 +67,7 @@
         "tier": "core",
         "pushed_at": "2026-12-30T04:00:28Z",
         "pushed_at_source": "api",
-        "stars": 506,
+        "stars": 510,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -120,7 +93,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T06:16:05Z",
         "pushed_at_source": "api",
-        "stars": 650,
+        "stars": 670,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -151,15 +124,15 @@
       "981773252/tesla-usb-root-mark-panel": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
-        "pushed_at": "2027-01-01T07:18:45Z",
+        "pushed_at": "2027-01-01T08:32:53Z",
         "pushed_at_source": "api",
-        "stars": 48,
+        "stars": 52,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
         "disabled": false,
-        "latest_release": "v1.0.15",
-        "latest_commit": "f55b2a17",
+        "latest_release": "v1.0.17",
+        "latest_commit": "b12e92f2",
         "readme_firmware": [
           "2026.26.200",
           "2026.26.200.11"
@@ -171,8 +144,8 @@
           "赞赏",
           "赞助token"
         ],
-        "readme_hash": "d12d7dcba07acec1ca14c1b66bd1df47a2ec6405894f88a4c4f153750f06aceb",
-        "last_readme_check": "2027-01-01T07:23:02+00:00"
+        "readme_hash": "f39176b10177f371e7e2a38f1210404f0b132cc201ada6b0f04f6eea321d7d23",
+        "last_readme_check": "2027-01-01T08:58:06+00:00"
       },
       "Kaiser-DMr/esp32-lvm-gadget-static-analysis": {
         "route": "LVM-PV",
@@ -228,7 +201,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 196,
+        "stars": 200,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -255,7 +228,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T15:44:04Z",
         "pushed_at_source": "api",
-        "stars": 229,
+        "stars": 233,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -297,7 +270,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 292,
+        "stars": 295,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -320,7 +293,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T08:10:18Z",
         "pushed_at_source": "api",
-        "stars": 41,
+        "stars": 42,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
         "archived": false,
@@ -333,7 +306,7 @@
         "readme_routes": [],
         "readme_risk": [],
         "readme_hash": "695d0873f1cc58356953b33ff4708a6bb90aebe0dc2f3c88145229cf0869d1b8",
-        "last_readme_check": "2026-12-31T08:57:25+00:00"
+        "last_readme_check": "2027-01-01T08:58:14+00:00"
       },
       "zhygyy/MCU2-CarPlay": {
         "route": "root-dependent",
@@ -380,7 +353,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 141,
+        "stars": 142,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -608,7 +581,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-drive-modes-tlssc": {
-        "stars": 26,
+        "stars": 29,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-25T03:27:45Z",
@@ -653,7 +626,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 149,
+        "stars": 169,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T06:06:50Z",
@@ -689,7 +662,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 14,
+        "stars": 20,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2026-12-31T15:39:14Z",
@@ -1477,7 +1450,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-01T07:23:55+00:00",
+      "last_check": "2027-01-01T08:59:00+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1500,8 +1473,8 @@
         }
       }
     },
-    "run_count": 34,
-    "generated_at": "2027-01-01T07:23:55+00:00",
+    "run_count": 35,
+    "generated_at": "2027-01-01T08:59:00+00:00",
     "baseline": true
   }
 }
