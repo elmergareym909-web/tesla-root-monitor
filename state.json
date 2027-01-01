@@ -5,7 +5,7 @@
       "tier": "core",
       "pushed_at": "2026-12-17T01:56:25Z",
       "pushed_at_source": "api",
-      "stars": 12,
+      "stars": 13,
       "license": "NO-LICENSE",
       "description": "Tesla firmware audit and fixed-marker USB command-path research notes.",
       "archived": false,
@@ -28,7 +28,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T09:38:05Z",
       "pushed_at_source": "api",
-      "stars": 516,
+      "stars": 518,
       "license": "NOASSERTION",
       "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
       "archived": false,
@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T10:04:14Z",
       "pushed_at_source": "api",
-      "stars": 685,
+      "stars": 688,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -85,15 +85,15 @@
     "981773252/tesla-usb-root-mark-panel": {
       "route": "udev-REMOVE_CMD",
       "tier": "core",
-      "pushed_at": "2027-01-01T08:32:53Z",
+      "pushed_at": "2027-01-01T11:02:54Z",
       "pushed_at_source": "api",
-      "stars": 56,
+      "stars": 59,
       "license": "NOASSERTION",
       "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
       "archived": false,
       "disabled": false,
-      "latest_release": "v1.0.17",
-      "latest_commit": "b12e92f2",
+      "latest_release": "v1.0.18",
+      "latest_commit": "7a090514",
       "readme_firmware": [
         "2026.26.200",
         "2026.26.200.11"
@@ -105,8 +105,8 @@
         "赞赏",
         "赞助token"
       ],
-      "readme_hash": "f39176b10177f371e7e2a38f1210404f0b132cc201ada6b0f04f6eea321d7d23",
-      "last_readme_check": "2027-01-01T08:58:06+00:00"
+      "readme_hash": "28d689d4c128caf659993a3f5f7bf108590aabb0f84920d6ab441d1ed74fcb82",
+      "last_readme_check": "2027-01-01T11:50:37+00:00"
     },
     "Kaiser-DMr/esp32-lvm-gadget-static-analysis": {
       "route": "LVM-PV",
@@ -162,7 +162,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T06:45:19Z",
       "pushed_at_source": "api",
-      "stars": 205,
+      "stars": 208,
       "license": "MIT",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "archived": false,
@@ -187,27 +187,27 @@
     "jiahao2333/PlaidBox": {
       "route": "no-root-alternative",
       "tier": "core",
-      "pushed_at": "2026-12-31T15:44:04Z",
+      "pushed_at": "2027-01-01T11:44:28Z",
       "pushed_at_source": "api",
-      "stars": 237,
+      "stars": 240,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
       "disabled": false,
       "latest_release": "v2.9.2",
-      "latest_commit": "7ebac3cf",
+      "latest_commit": "9b8e2707",
       "readme_firmware": [],
       "readme_routes": [],
       "readme_risk": [],
-      "readme_hash": "8716b2dd0de6b9cfa782445074b294806124e36ab125abbd6761195f6d02dbd2",
-      "last_readme_check": "2026-12-31T15:55:52+00:00"
+      "readme_hash": "1a636c48d523966de99380c18e617bc644941903dc6f3a1220f504349ac6b912",
+      "last_readme_check": "2027-01-01T11:50:41+00:00"
     },
     "AfeiFun/TslaRoot": {
       "route": "udev-REMOVE_CMD",
       "tier": "core",
       "pushed_at": "2026-12-28T06:56:30Z",
       "pushed_at_source": "api",
-      "stars": 42,
+      "stars": 43,
       "license": "MIT",
       "description": "Tesla Intel MCU2 (2026.26.200.11) Root toolkit: USB root, RootSSH, Tailscale remote access, and runtime OTA blocking | Tesla Intel MCU2 车机 Root 工具集：U 盘 Root、RootSSH、Tailscale 远程入口与 OTA 拦截",
       "archived": false,
@@ -231,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 299,
+      "stars": 302,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -254,7 +254,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T08:10:18Z",
       "pushed_at_source": "api",
-      "stars": 43,
+      "stars": 48,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
       "archived": false,
@@ -314,7 +314,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-12-30T13:33:17Z",
       "pushed_at_source": "api",
-      "stars": 145,
+      "stars": 146,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
       "archived": false,
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 179,
+      "stars": 187,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2027-01-01T06:06:50Z",
@@ -605,7 +605,7 @@
       "first_seen": "2026-12-31T14:07:11+00:00"
     },
     "aa8673045-lang/tesla-infoz-30012-revive": {
-      "stars": 9,
+      "stars": 8,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2027-01-01T06:21:03Z",
@@ -623,7 +623,7 @@
       "first_seen": "2027-01-01T02:57:53+00:00"
     },
     "emo666/tesla-30012-oneclick-root": {
-      "stars": 29,
+      "stars": 34,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2026-12-31T15:39:14Z",
@@ -1411,7 +1411,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2027-01-01T10:55:51+00:00",
+    "last_check": "2027-01-01T11:51:26+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1434,7 +1434,7 @@
       }
     }
   },
-  "run_count": 37,
-  "generated_at": "2027-01-01T10:55:51+00:00",
+  "run_count": 38,
+  "generated_at": "2027-01-01T11:51:26+00:00",
   "baseline": true
 }
