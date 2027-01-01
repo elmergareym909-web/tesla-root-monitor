@@ -26,15 +26,15 @@
     "Kaiser-DMr/Tesla-USB-Root": {
       "route": "udev-REMOVE_CMD",
       "tier": "core",
-      "pushed_at": "2026-12-30T04:00:28Z",
+      "pushed_at": "2027-01-01T09:38:05Z",
       "pushed_at_source": "api",
-      "stars": 510,
+      "stars": 515,
       "license": "NOASSERTION",
       "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
       "archived": false,
       "disabled": false,
       "latest_release": "v1.0.5",
-      "latest_commit": "c1b4c1b4",
+      "latest_commit": "ad963d52",
       "readme_firmware": [
         "2026.26.6.5",
         "2026.38.5.13"
@@ -46,21 +46,21 @@
         "NO CLAUDE",
         "MITNC"
       ],
-      "readme_hash": "0137753ba50b344f6808058765458370ad97412a90dd03e2f413d222de3cfec9",
-      "last_readme_check": "2026-12-31T19:51:45+00:00"
+      "readme_hash": "be853342c555caadae7e50b871ebff4788f68fdf42da220cacba905f4e65cd03",
+      "last_readme_check": "2027-01-01T09:56:42+00:00"
     },
     "SZK01010101010101/tesla-rootssh": {
       "route": "udev-REMOVE_CMD",
       "tier": "core",
-      "pushed_at": "2027-01-01T06:16:05Z",
+      "pushed_at": "2027-01-01T09:23:52Z",
       "pushed_at_source": "api",
-      "stars": 670,
+      "stars": 679,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
       "disabled": false,
-      "latest_release": "v1.1.12",
-      "latest_commit": "8e36186a",
+      "latest_release": "v1.1.13",
+      "latest_commit": "bbdcdaf0",
       "readme_firmware": [
         "2026.26.200.11",
         "2026.26.300.12"
@@ -79,15 +79,15 @@
         "卡密",
         "联网激活"
       ],
-      "readme_hash": "157d36e25a26a483f6d59131a2300d1fba4554b97462af0c1e881a16c2f537c4",
-      "last_readme_check": "2027-01-01T07:23:01+00:00"
+      "readme_hash": "84973d658729902834cbe1bbaf490011769ef8adafcc9d472f7e9d0a5819cff7",
+      "last_readme_check": "2027-01-01T09:56:42+00:00"
     },
     "981773252/tesla-usb-root-mark-panel": {
       "route": "udev-REMOVE_CMD",
       "tier": "core",
       "pushed_at": "2027-01-01T08:32:53Z",
       "pushed_at_source": "api",
-      "stars": 52,
+      "stars": 54,
       "license": "NOASSERTION",
       "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
       "archived": false,
@@ -189,7 +189,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T15:44:04Z",
       "pushed_at_source": "api",
-      "stars": 233,
+      "stars": 235,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
@@ -207,7 +207,7 @@
       "tier": "core",
       "pushed_at": "2026-12-28T06:56:30Z",
       "pushed_at_source": "api",
-      "stars": 41,
+      "stars": 42,
       "license": "MIT",
       "description": "Tesla Intel MCU2 (2026.26.200.11) Root toolkit: USB root, RootSSH, Tailscale remote access, and runtime OTA blocking | Tesla Intel MCU2 车机 Root 工具集：U 盘 Root、RootSSH、Tailscale 远程入口与 OTA 拦截",
       "archived": false,
@@ -231,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 295,
+      "stars": 298,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -254,7 +254,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T08:10:18Z",
       "pushed_at_source": "api",
-      "stars": 42,
+      "stars": 43,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
       "archived": false,
@@ -314,7 +314,7 @@
       "tier": "ecosystem",
       "pushed_at": "2026-12-30T13:33:17Z",
       "pushed_at_source": "api",
-      "stars": 142,
+      "stars": 144,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
       "archived": false,
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 169,
+      "stars": 174,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2027-01-01T06:06:50Z",
@@ -605,7 +605,7 @@
       "first_seen": "2026-12-31T14:07:11+00:00"
     },
     "aa8673045-lang/tesla-infoz-30012-revive": {
-      "stars": 7,
+      "stars": 8,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2027-01-01T06:21:03Z",
@@ -623,7 +623,7 @@
       "first_seen": "2027-01-01T02:57:53+00:00"
     },
     "emo666/tesla-30012-oneclick-root": {
-      "stars": 20,
+      "stars": 23,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2026-12-31T15:39:14Z",
@@ -1411,7 +1411,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2027-01-01T08:59:00+00:00",
+    "last_check": "2027-01-01T09:57:32+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1434,7 +1434,7 @@
       }
     }
   },
-  "run_count": 35,
-  "generated_at": "2027-01-01T08:59:00+00:00",
+  "run_count": 36,
+  "generated_at": "2027-01-01T09:57:32+00:00",
   "baseline": true
 }
