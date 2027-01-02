@@ -28,7 +28,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T09:38:05Z",
       "pushed_at_source": "api",
-      "stars": 552,
+      "stars": 553,
       "license": "NOASSERTION",
       "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
       "archived": false,
@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2027-01-02T03:38:35Z",
       "pushed_at_source": "api",
-      "stars": 780,
+      "stars": 785,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -87,7 +87,7 @@
       "tier": "core",
       "pushed_at": "2027-01-01T11:59:43Z",
       "pushed_at_source": "api",
-      "stars": 85,
+      "stars": 88,
       "license": "NOASSERTION",
       "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
       "archived": false,
@@ -140,7 +140,7 @@
       "tier": "core",
       "pushed_at": "2026-12-30T08:07:34Z",
       "pushed_at_source": "api",
-      "stars": 76,
+      "stars": 77,
       "license": "NO-LICENSE",
       "description": "tesla-root esp32-lvm-gadget",
       "archived": false,
@@ -160,15 +160,15 @@
     "Bruce-Ming/tesla-infoz-usb-lvm-root": {
       "route": "LVM-PV",
       "tier": "core",
-      "pushed_at": "2026-12-31T06:45:19Z",
+      "pushed_at": "2027-01-02T05:46:47Z",
       "pushed_at_source": "api",
-      "stars": 230,
+      "stars": 232,
       "license": "MIT",
       "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
       "archived": false,
       "disabled": false,
       "latest_release": "v1.0.0",
-      "latest_commit": "06c3183f",
+      "latest_commit": "46cde763",
       "readme_firmware": [
         "2026.26.300.12",
         "2026.38.6"
@@ -181,8 +181,8 @@
         "131072"
       ],
       "readme_risk": [],
-      "readme_hash": "b117d5201e0753f3e2db0261eae433d0c36c2881b6e29798706e98ebd6a7cb74",
-      "last_readme_check": "2027-01-01T07:23:06+00:00"
+      "readme_hash": "346f8329ca35e1bb60c50c82541d90a06eb979890ddeaca248960edf2484c41e",
+      "last_readme_check": "2027-01-02T05:50:58+00:00"
     },
     "jiahao2333/PlaidBox": {
       "route": "no-root-alternative",
@@ -207,7 +207,7 @@
       "tier": "core",
       "pushed_at": "2026-12-28T06:56:30Z",
       "pushed_at_source": "api",
-      "stars": 46,
+      "stars": 45,
       "license": "MIT",
       "description": "Tesla Intel MCU2 (2026.26.200.11) Root toolkit: USB root, RootSSH, Tailscale remote access, and runtime OTA blocking | Tesla Intel MCU2 车机 Root 工具集：U 盘 Root、RootSSH、Tailscale 远程入口与 OTA 拦截",
       "archived": false,
@@ -231,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 327,
+      "stars": 329,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -542,7 +542,7 @@
       "first_seen": "2026-12-30T13:50:53+00:00"
     },
     "zzctines/tesla-infoz-drive-modes-tlssc": {
-      "stars": 33,
+      "stars": 36,
       "route": "firmware-patch",
       "query": "tesla-infoz",
       "pushed_at": "2026-12-25T03:27:45Z",
@@ -587,7 +587,7 @@
       "first_seen": "2026-12-30T20:39:17+00:00"
     },
     "981773252/tesla-usb-autoinstall": {
-      "stars": 262,
+      "stars": 264,
       "route": "firmware-specific",
       "query": "\"2026.26.200.11\" tesla",
       "pushed_at": "2027-01-01T12:54:29Z",
@@ -605,7 +605,7 @@
       "first_seen": "2026-12-31T14:07:11+00:00"
     },
     "aa8673045-lang/tesla-infoz-30012-revive": {
-      "stars": 15,
+      "stars": 17,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2027-01-01T06:21:03Z",
@@ -623,7 +623,7 @@
       "first_seen": "2027-01-01T02:57:53+00:00"
     },
     "emo666/tesla-30012-oneclick-root": {
-      "stars": 65,
+      "stars": 68,
       "route": "firmware-specific",
       "query": "\"2026.26.300.12\" root tesla",
       "pushed_at": "2027-01-01T15:10:34Z",
@@ -1429,7 +1429,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2027-01-02T04:56:08+00:00",
+    "last_check": "2027-01-02T05:51:46+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1452,7 +1452,7 @@
       }
     }
   },
-  "run_count": 55,
-  "generated_at": "2027-01-02T04:56:08+00:00",
+  "run_count": 56,
+  "generated_at": "2027-01-02T05:51:46+00:00",
   "baseline": true
 }
