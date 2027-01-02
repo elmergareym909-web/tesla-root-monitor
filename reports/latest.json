@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:51:46+00:00",
+  "generated_at": "2027-01-02T07:05:26+00:00",
   "baseline": false,
   "api_calls": 63,
   "supplement_hits": 0,
@@ -11,20 +11,29 @@
     {
       "priority": "P1",
       "type": "repo_push",
-      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "title": "仓库有新推送: Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "detail": "pushed_at: 2026-12-31T06:45:19Z → 2027-01-02T05:46:47Z",
-      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "time": "2027-01-02T05:50:57+00:00"
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
+      "detail": "pushed_at: 2027-01-02T03:38:35Z → 2027-01-02T06:11:17Z",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
+      "time": "2027-01-02T07:04:37+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_release",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.15",
+      "detail": "**修复** - **macOS 写盘 `Operation not permitted(1)`（euid=0 仍被拒）**：根因不是签名、也不是没给 RootSSH.app「完全磁盘访问」，而是写盘走 AppleScript `do shell script ... with administrator privileges` 时，那条 root shell 会话被 tccd 判为「无图形访问」（`Auth Right: Denied (Service Policy)` / `auth_reason=5` / `clientHasGraphicsAcc",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.15",
+      "time": "2027-01-02T07:04:37+00:00"
     },
     {
       "priority": "P1",
       "type": "new_commit",
-      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "title": "新提交: Bruce-Ming/tesla-infoz-usb-lvm-root@46cde763",
-      "detail": "Add postroot tooling, expand usage notes and AI-friendly docs",
-      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root/commit/46cde7630a652a5b59e2325d78862625e6585737",
-      "time": "2027-01-02T05:50:58+00:00"
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新提交: SZK01010101010101/tesla-rootssh@c1492faa",
+      "detail": "v1.1.15：macOS 写盘改走「终端 + sudo」（修 TCC EPERM）+ Atom 300.12 EAP 文案",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/c1492faaaf5b4319cd05343bf1ad55fb4d98d95b",
+      "time": "2027-01-02T07:04:38+00:00"
     }
   ],
   "warnings": [],
@@ -58,7 +67,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 553,
+        "stars": 557,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -82,15 +91,15 @@
       "SZK01010101010101/tesla-rootssh": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
-        "pushed_at": "2027-01-02T03:38:35Z",
+        "pushed_at": "2027-01-02T06:11:17Z",
         "pushed_at_source": "api",
-        "stars": 785,
+        "stars": 797,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
         "disabled": false,
-        "latest_release": "v1.1.14",
-        "latest_commit": "a80e2864",
+        "latest_release": "v1.1.15",
+        "latest_commit": "c1492faa",
         "readme_firmware": [
           "2026.26.200.11",
           "2026.26.300.12"
@@ -109,8 +118,8 @@
           "卡密",
           "联网激活"
         ],
-        "readme_hash": "84973d658729902834cbe1bbaf490011769ef8adafcc9d472f7e9d0a5819cff7",
-        "last_readme_check": "2027-01-02T03:55:51+00:00"
+        "readme_hash": "b60aa43277864f27c2e5d66525be73515557c4af0604ed0fc98f586854959092",
+        "last_readme_check": "2027-01-02T07:04:38+00:00"
       },
       "981773252/tesla-usb-root-mark-panel": {
         "route": "udev-REMOVE_CMD",
@@ -192,7 +201,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T05:46:47Z",
         "pushed_at_source": "api",
-        "stars": 232,
+        "stars": 235,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -219,7 +228,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T15:56:30Z",
         "pushed_at_source": "api",
-        "stars": 260,
+        "stars": 262,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -344,7 +353,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 161,
+        "stars": 163,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -545,7 +554,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "kumamotox/tesla-wifi-hotspot-plaidbox": {
-        "stars": 22,
+        "stars": 21,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2027-01-01T04:45:41Z",
@@ -572,7 +581,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-drive-modes-tlssc": {
-        "stars": 36,
+        "stars": 37,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-25T03:27:45Z",
@@ -617,7 +626,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 264,
+        "stars": 268,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T12:54:29Z",
@@ -635,7 +644,7 @@
         "first_seen": "2026-12-31T14:07:11+00:00"
       },
       "aa8673045-lang/tesla-infoz-30012-revive": {
-        "stars": 17,
+        "stars": 18,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T06:21:03Z",
@@ -653,7 +662,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 68,
+        "stars": 69,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T15:10:34Z",
@@ -665,7 +674,7 @@
         "stars": 11,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
-        "pushed_at": "2027-01-01T15:10:37Z",
+        "pushed_at": "2027-01-02T06:41:46Z",
         "created_at": "2026-12-31T15:49:04Z",
         "description": "Tesla 2026.26.200.11 车机离线配置工具盘（个人自用，U 盘方式）：Windows/macOS 双击一键制作，配置 EAP 档位 / 召唤 1000m / 安装 PlaidBox；仅内存改动，重启还原",
         "first_seen": "2027-01-01T14:03:01+00:00"
@@ -1459,7 +1468,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T05:51:46+00:00",
+      "last_check": "2027-01-02T07:05:26+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1482,8 +1491,8 @@
         }
       }
     },
-    "run_count": 56,
-    "generated_at": "2027-01-02T05:51:46+00:00",
+    "run_count": 57,
+    "generated_at": "2027-01-02T07:05:26+00:00",
     "baseline": true
   }
 }
