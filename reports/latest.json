@@ -1,13 +1,41 @@
 {
-  "generated_at": "2027-01-02T08:53:45+00:00",
+  "generated_at": "2027-01-02T09:49:29+00:00",
   "baseline": false,
-  "api_calls": 62,
+  "api_calls": 64,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4979,
+  "rate_limit_remaining": 4958,
   "rate_limit_search": 14,
   "watched_count": 22,
-  "discovered_count": 18,
-  "events": [],
+  "discovered_count": 19,
+  "events": [
+    {
+      "priority": "P1",
+      "type": "repo_push",
+      "repo": "jiahao2333/PlaidBox",
+      "title": "仓库有新推送: jiahao2333/PlaidBox",
+      "detail": "pushed_at: 2027-01-01T15:56:30Z → 2027-01-02T09:05:37Z",
+      "url": "https://github.com/jiahao2333/PlaidBox",
+      "time": "2027-01-02T09:48:38+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_commit",
+      "repo": "jiahao2333/PlaidBox",
+      "title": "新提交: jiahao2333/PlaidBox@dd962007",
+      "detail": "release: PlaidBox v2.10.3 (auto-sync on open, post-install desktop reload bar, merge PR #12 & rebuild binaries)",
+      "url": "https://github.com/jiahao2333/PlaidBox/commit/dd962007ed5b12d0a2eea0b216b5384525dc8a17",
+      "time": "2027-01-02T09:48:39+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_project",
+      "repo": "CARyanChan/Tesla-USB-Root-for-Atom",
+      "title": "发现新项目: CARyanChan/Tesla-USB-Root-for-Atom (6★)",
+      "detail": "[firmware-specific] 查询 '\"2026.26.300.12\" root tesla' · Tesla-USB-Root for Atom — Atom MCU2 (2026.26.300.12) 专用：一插即 root 工具箱（全屏UI / EAP / 召唤 / 哨兵实时摄像头 / TSU 整合）",
+      "url": "https://github.com/CARyanChan/Tesla-USB-Root-for-Atom",
+      "time": "2027-01-02T09:48:56+00:00"
+    }
+  ],
   "warnings": [],
   "state": {
     "repos": {
@@ -39,7 +67,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 559,
+        "stars": 562,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -65,7 +93,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T06:11:17Z",
         "pushed_at_source": "api",
-        "stars": 809,
+        "stars": 818,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -98,7 +126,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T11:59:43Z",
         "pushed_at_source": "api",
-        "stars": 88,
+        "stars": 89,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
@@ -173,7 +201,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T05:46:47Z",
         "pushed_at_source": "api",
-        "stars": 238,
+        "stars": 239,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -198,7 +226,7 @@
       "jiahao2333/PlaidBox": {
         "route": "no-root-alternative",
         "tier": "core",
-        "pushed_at": "2027-01-01T15:56:30Z",
+        "pushed_at": "2027-01-02T09:05:37Z",
         "pushed_at_source": "api",
         "stars": 264,
         "license": "AGPL-3.0",
@@ -206,12 +234,12 @@
         "archived": false,
         "disabled": false,
         "latest_release": "v2.9.2",
-        "latest_commit": "0ae28b12",
+        "latest_commit": "dd962007",
         "readme_firmware": [],
         "readme_routes": [],
         "readme_risk": [],
-        "readme_hash": "a7ee67319b7f645fc77f5e3a02470b46b2058ab0c27e235597bff666ae2cbfe3",
-        "last_readme_check": "2027-01-01T16:54:29+00:00"
+        "readme_hash": "8fb64c7c49640fcd83dec722e572bdaa4dc47dbce08c187c0b72b99a13894335",
+        "last_readme_check": "2027-01-02T09:48:39+00:00"
       },
       "AfeiFun/TslaRoot": {
         "route": "udev-REMOVE_CMD",
@@ -242,7 +270,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 333,
+        "stars": 335,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -278,7 +306,7 @@
         "readme_routes": [],
         "readme_risk": [],
         "readme_hash": "695d0873f1cc58356953b33ff4708a6bb90aebe0dc2f3c88145229cf0869d1b8",
-        "last_readme_check": "2027-01-01T08:58:14+00:00"
+        "last_readme_check": "2027-01-02T09:48:42+00:00"
       },
       "zhygyy/MCU2-CarPlay": {
         "route": "root-dependent",
@@ -553,7 +581,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-drive-modes-tlssc": {
-        "stars": 40,
+        "stars": 41,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-25T03:27:45Z",
@@ -598,7 +626,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 277,
+        "stars": 282,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T12:54:29Z",
@@ -634,7 +662,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 72,
+        "stars": 75,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T15:10:34Z",
@@ -659,6 +687,15 @@
         "created_at": "2026-12-30T16:29:23Z",
         "description": "Tesla INFOZ 2026.26.300.12 mod port from 2026.26.200.11 (FSD, webcam, TLSSC, theater, OTA, smart summon, vents, no-elon, SR lane-smooth)",
         "first_seen": "2027-01-01T17:43:52+00:00"
+      },
+      "caryanchan/tesla-usb-root-for-atom": {
+        "stars": 6,
+        "route": "firmware-specific",
+        "query": "\"2026.26.300.12\" root tesla",
+        "pushed_at": "2027-01-02T07:52:34Z",
+        "created_at": "2027-01-02T07:42:44Z",
+        "description": "Tesla-USB-Root for Atom — Atom MCU2 (2026.26.300.12) 专用：一插即 root 工具箱（全屏UI / EAP / 召唤 / 哨兵实时摄像头 / TSU 整合）",
+        "first_seen": "2027-01-02T09:48:56+00:00"
       }
     },
     "firmware": {
@@ -1440,7 +1477,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T08:53:45+00:00",
+      "last_check": "2027-01-02T09:49:29+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1463,8 +1500,8 @@
         }
       }
     },
-    "run_count": 59,
-    "generated_at": "2027-01-02T08:53:45+00:00",
+    "run_count": 60,
+    "generated_at": "2027-01-02T09:49:29+00:00",
     "baseline": true
   }
 }
