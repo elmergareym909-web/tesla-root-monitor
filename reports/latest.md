@@ -1,26 +1,18 @@
 # Tesla 车机 Root 开源生态 · 增量监控报告
 
-- 生成时间：2027-01-02T07:05:26+00:00
+- 生成时间：2027-01-02T08:00:02+00:00
 - 监控仓库：22 个；累计发现：18 个
-- GitHub API 请求：63 次；GitHub 通道缓存补全：0 次；剩余配额：4978
-- 事件统计：P0 0 · P1 3 · P2 0
-
-## P1 · 重要变化
-
-| 类型 | 对象 | 标题 | 详情 |
-|---|---|---|---|
-| repo_push | SZK01010101010101/tesla-rootssh | [仓库有新推送: SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | pushed_at: 2027-01-02T03:38:35Z → 2027-01-02T06:11:17Z |
-| new_release | SZK01010101010101/tesla-rootssh | [新版本发布: SZK01010101010101/tesla-rootssh v1.1.15](https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.15) | **修复** - **macOS 写盘 `Operation not permitted(1)`（euid=0 仍被拒）**：根因不是签名、也不是没给 RootSSH.app「完全磁盘访问」，而是写盘走 AppleScript `do shell script ... with administrator privileges` 时，那条 root shell 会话被 tccd 判为「无图形访问」（`Auth Right: Denied |
-| new_commit | SZK01010101010101/tesla-rootssh | [新提交: SZK01010101010101/tesla-rootssh@c1492faa](https://github.com/SZK01010101010101/tesla-rootssh/commit/c1492faaaf5b4319cd05343bf1ad55fb4d98d95b) | v1.1.15：macOS 写盘改走「终端 + sudo」（修 TCC EPERM）+ Atom 300.12 EAP 文案 |
+- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4957
+- 事件统计：P0 0 · P1 0 · P2 0
 
 ## 核心仓库快照
 
 | 仓库 | 路线 | 星标 | 许可 | 最新版本 | 最新提交 | 最近推送 |
 |---|---|---:|---|---|---|---|
-| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 797 | NO-LICENSE | v1.1.15 | c1492faa | 2027-01-02 |
-| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 557 | NOASSERTION | v1.0.5 | ad963d52 | 2027-01-01 |
-| [XiaoMiku01/allplay-tesla](https://github.com/XiaoMiku01/allplay-tesla) | root-dependent | 329 | MIT | - | 37a2c252 | 2026-12-31 |
-| [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 262 | AGPL-3.0 | v2.9.2 | 0ae28b12 | 2027-01-01 |
+| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 802 | NO-LICENSE | v1.1.15 | c1492faa | 2027-01-02 |
+| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 558 | NOASSERTION | v1.0.5 | ad963d52 | 2027-01-01 |
+| [XiaoMiku01/allplay-tesla](https://github.com/XiaoMiku01/allplay-tesla) | root-dependent | 331 | MIT | - | 37a2c252 | 2026-12-31 |
+| [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 264 | AGPL-3.0 | v2.9.2 | 0ae28b12 | 2027-01-01 |
 | [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 235 | MIT | v1.0.0 | 46cde763 | 2027-01-02 |
 | [981773252/tesla-usb-root-mark-panel](https://github.com/981773252/tesla-usb-root-mark-panel) | udev-REMOVE_CMD | 88 | NOASSERTION | v1.0.18 | f5ece715 | 2027-01-01 |
 | [rapRabbit/esp32-lvm-gadget](https://github.com/rapRabbit/esp32-lvm-gadget) | LVM-PV | 77 | NO-LICENSE | - | 4ab7ead8 | 2026-12-30 |
@@ -44,10 +36,10 @@
 
 | 仓库 | 路线 | 星标 | 首次发现 | 描述 |
 |---|---|---:|---|---|
-| [981773252/tesla-usb-autoinstall](https://github.com/981773252/tesla-usb-autoinstall) | firmware-specific | 268 | 2026-12-31 | Tesla 离线安装盘制作工具（PlaidBox 改装车机 · 一键自动安装）：旧固件 2026.26.200.11 N-2 扇区方式 + 新固件 2026.26.300.12 LVM 触发方式，Windows/macOS 双击启动、全程离 |
-| [emo666/tesla-30012-oneclick-root](https://github.com/emo666/tesla-30012-oneclick-root) | firmware-specific | 69 | 2027-01-01 | Tesla 2026.26.300.12 一键 Root：LilyGO T-2CAN / Waveshare ESP32-S3-RS485-CAN 固件 + U 盘镜像，插上自动 root + EAP + 召唤 1000m + PlaidB |
+| [981773252/tesla-usb-autoinstall](https://github.com/981773252/tesla-usb-autoinstall) | firmware-specific | 273 | 2026-12-31 | Tesla 离线安装盘制作工具（PlaidBox 改装车机 · 一键自动安装）：旧固件 2026.26.200.11 N-2 扇区方式 + 新固件 2026.26.300.12 LVM 触发方式，Windows/macOS 双击启动、全程离 |
+| [emo666/tesla-30012-oneclick-root](https://github.com/emo666/tesla-30012-oneclick-root) | firmware-specific | 70 | 2027-01-01 | Tesla 2026.26.300.12 一键 Root：LilyGO T-2CAN / Waveshare ESP32-S3-RS485-CAN 固件 + U 盘镜像，插上自动 root + EAP + 召唤 1000m + PlaidB |
 | [zzctines/tesla-infoz-fsd-control](https://github.com/zzctines/tesla-infoz-fsd-control) | firmware-specific | 53 | 2026-12-30 | Tesla INFOZ 2026.26.200.11 - open FSD control authority (libQtCarGUI patch) |
-| [zzctines/tesla-infoz-drive-modes-tlssc](https://github.com/zzctines/tesla-infoz-drive-modes-tlssc) | firmware-patch | 37 | 2026-12-30 | Tesla INFOZ - acceleration modes / traction slider / TLSSC / auto shift / AP speed limit / USS ten-zone (GUI+VAPI patch) |
+| [zzctines/tesla-infoz-drive-modes-tlssc](https://github.com/zzctines/tesla-infoz-drive-modes-tlssc) | firmware-patch | 39 | 2026-12-30 | Tesla INFOZ - acceleration modes / traction slider / TLSSC / auto shift / AP speed limit / USS ten-zone (GUI+VAPI patch) |
 | [zzctines/tesla-infoz-smart-summon-utils](https://github.com/zzctines/tesla-infoz-smart-summon-utils) | firmware-patch | 27 | 2026-12-30 | Tesla INFOZ - smart summon 1000m leash + config-change no auto-restart (GUI/Utils patch) |
 | [bruce-ming/tesla-infoz-usb-lvm-root](https://github.com/bruce-ming/tesla-infoz-usb-lvm-root) | firmware-specific | 27 | 2026-12-30 | Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling |
 | [zzctines/lane-smooth-tesla](https://github.com/zzctines/lane-smooth-tesla) | firmware-specific | 25 | 2026-12-30 | Lane smooth visual patch (libApVizGodot + ap_visualization.zip) for Tesla INFOZ 2026.26.200.11 |
@@ -60,7 +52,7 @@
 | [emo666/tesla-20011-oneclick-root](https://github.com/emo666/tesla-20011-oneclick-root) | firmware-specific | 11 | 2027-01-01 | Tesla 2026.26.200.11 车机离线配置工具盘（个人自用，U 盘方式）：Windows/macOS 双击一键制作，配置 EAP 档位 / 召唤 1000m / 安装 PlaidBox；仅内存改动，重启还原 |
 | [zzctines/tesla-infoz-webcam-unlock](https://github.com/zzctines/tesla-infoz-webcam-unlock) | firmware-specific | 9 | 2026-12-30 | Tesla Model 3 Intel MCU (INFOZ 2026.26.200.11) remote camera unlock: libQtCarGUI/libQtCarVAPI/QtCarServer byte patches |
 | [zeenwee/tesla-root-300](https://github.com/zeenwee/tesla-root-300) | LVM-PV | 8 | 2026-12-31 | ESP32-S3 USB LVM gadget for Tesla 2026.26.300.x (INFOZ): auto root -> SSH reverse tunnel -> PlaidBox; Wi-Fi scan/connect |
-| [cos003/tesla-infoz-300.12-mod](https://github.com/cos003/tesla-infoz-300.12-mod) | firmware-specific | 6 | 2027-01-01 | Tesla INFOZ 2026.26.300.12 mod port from 2026.26.200.11 (FSD, webcam, TLSSC, theater, OTA, smart summon, vents, no-elon, |
+| [cos003/tesla-infoz-300.12-mod](https://github.com/cos003/tesla-infoz-300.12-mod) | firmware-specific | 7 | 2027-01-01 | Tesla INFOZ 2026.26.300.12 mod port from 2026.26.200.11 (FSD, webcam, TLSSC, theater, OTA, smart summon, vents, no-elon, |
 | [pjaxcn/allplay-tesla](https://github.com/pjaxcn/allplay-tesla) | firmware-specific | 5 | 2027-01-01 | Stable AllPlay Tesla build for CN 2026.26.200.11 |
 
 ## 固件版本态势
@@ -84,4 +76,4 @@
 - 关注两类供应链风险：公开示例 SSH 私钥被复用、以及仓库新增卡密/联网激活或改为非 OSI 许可。
 
 ---
-生成于 2027-01-02T07:05:26 · Tesla 车机 Root 开源生态监控
+生成于 2027-01-02T08:00:02 · Tesla 车机 Root 开源生态监控

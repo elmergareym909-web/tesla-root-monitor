@@ -1,41 +1,13 @@
 {
-  "generated_at": "2027-01-02T07:05:26+00:00",
+  "generated_at": "2027-01-02T08:00:02+00:00",
   "baseline": false,
-  "api_calls": 63,
+  "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4957,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 18,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
-      "detail": "pushed_at: 2027-01-02T03:38:35Z → 2027-01-02T06:11:17Z",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
-      "time": "2027-01-02T07:04:37+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_release",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.15",
-      "detail": "**修复** - **macOS 写盘 `Operation not permitted(1)`（euid=0 仍被拒）**：根因不是签名、也不是没给 RootSSH.app「完全磁盘访问」，而是写盘走 AppleScript `do shell script ... with administrator privileges` 时，那条 root shell 会话被 tccd 判为「无图形访问」（`Auth Right: Denied (Service Policy)` / `auth_reason=5` / `clientHasGraphicsAcc",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.15",
-      "time": "2027-01-02T07:04:37+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新提交: SZK01010101010101/tesla-rootssh@c1492faa",
-      "detail": "v1.1.15：macOS 写盘改走「终端 + sudo」（修 TCC EPERM）+ Atom 300.12 EAP 文案",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/c1492faaaf5b4319cd05343bf1ad55fb4d98d95b",
-      "time": "2027-01-02T07:04:38+00:00"
-    }
-  ],
+  "events": [],
   "warnings": [],
   "state": {
     "repos": {
@@ -67,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 557,
+        "stars": 558,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -93,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T06:11:17Z",
         "pushed_at_source": "api",
-        "stars": 797,
+        "stars": 802,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -228,7 +200,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T15:56:30Z",
         "pushed_at_source": "api",
-        "stars": 262,
+        "stars": 264,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -270,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 329,
+        "stars": 331,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -581,7 +553,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-drive-modes-tlssc": {
-        "stars": 37,
+        "stars": 39,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-25T03:27:45Z",
@@ -626,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 268,
+        "stars": 273,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T12:54:29Z",
@@ -662,7 +634,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 69,
+        "stars": 70,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T15:10:34Z",
@@ -680,7 +652,7 @@
         "first_seen": "2027-01-01T14:03:01+00:00"
       },
       "cos003/tesla-infoz-300.12-mod": {
-        "stars": 6,
+        "stars": 7,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2026-12-30T13:50:27Z",
@@ -1468,7 +1440,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T07:05:26+00:00",
+      "last_check": "2027-01-02T08:00:02+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1491,8 +1463,8 @@
         }
       }
     },
-    "run_count": 57,
-    "generated_at": "2027-01-02T07:05:26+00:00",
+    "run_count": 58,
+    "generated_at": "2027-01-02T08:00:02+00:00",
     "baseline": true
   }
 }
