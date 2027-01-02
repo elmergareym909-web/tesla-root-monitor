@@ -1,30 +1,48 @@
 {
-  "generated_at": "2027-01-02T17:42:20+00:00",
+  "generated_at": "2027-01-02T18:54:33+00:00",
   "baseline": false,
   "api_calls": 63,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4956,
+  "rate_limit_remaining": 4978,
   "rate_limit_search": 14,
   "watched_count": 22,
-  "discovered_count": 22,
+  "discovered_count": 23,
   "events": [
     {
       "priority": "P1",
       "type": "repo_push",
-      "repo": "981773252/tesla-usb-root-mark-panel",
-      "title": "仓库有新推送: 981773252/tesla-usb-root-mark-panel",
-      "detail": "pushed_at: 2027-01-01T11:59:43Z → 2027-01-02T16:46:09Z",
-      "url": "https://github.com/981773252/tesla-usb-root-mark-panel",
-      "time": "2027-01-02T17:41:27+00:00"
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
+      "detail": "pushed_at: 2027-01-02T12:48:13Z → 2027-01-02T17:58:18Z",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
+      "time": "2027-01-02T18:53:43+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_release",
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.16",
+      "detail": "**新增** - **每日数据限值突破**（车机补丁 A 区新按钮 + `--datalimit` / `--datalimit-revert`）：按 `.dynsym` 符号名定位 `WebcamManager::dataLimitReached` / `summonParkLimitReached`，入口 5 字节换成 `b0 00 c3 90 90`（`mov al,0; ret`）恒 false，并把 `trackDataUsage` 里两条累加指令（`addl %ebp,%r13d` / `addl %ebp,%r12d`）换成 `xor`，`",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.16",
+      "time": "2027-01-02T18:53:43+00:00"
     },
     {
       "priority": "P1",
       "type": "new_commit",
-      "repo": "981773252/tesla-usb-root-mark-panel",
-      "title": "新提交: 981773252/tesla-usb-root-mark-panel@8c550222",
-      "detail": "docs: README 首行加上醒目声明（不提供教学 / 所有项目自行研究 / 不要问）",
-      "url": "https://github.com/981773252/tesla-usb-root-mark-panel/commit/8c550222c99dccd35b53dd7f9be26750139229a2",
-      "time": "2027-01-02T17:41:27+00:00"
+      "repo": "SZK01010101010101/tesla-rootssh",
+      "title": "新提交: SZK01010101010101/tesla-rootssh@ca23bb4e",
+      "detail": "v1.1.16：数据限值突破（datalimit）+ 截图按钮（菜单第 11 项雨刮速度改为截图）+ Atom 文案清理",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/ca23bb4e4c0d4ea1c433efecab3c22065cd49b42",
+      "time": "2027-01-02T18:53:43+00:00"
+    },
+    {
+      "priority": "P1",
+      "type": "new_project",
+      "repo": "sisyphusyi/TCarLink",
+      "title": "发现新项目: sisyphusyi/TCarLink (5★)",
+      "detail": "[no-root-alternative] 查询 'PlaidBox tesla' · 特斯拉车机 ICCOA CarLink 互联插件 (PlaidBox L4) | 支持 AMD Ryzen (MCU3) & Intel Atom | OPPO Car+ / 小米 CarWith / vivo / 三星 60fps 有线投屏、半屏自适应与车载 4G 共享",
+      "url": "https://github.com/sisyphusyi/TCarLink",
+      "time": "2027-01-02T18:54:32+00:00"
     }
   ],
   "warnings": [],
@@ -82,15 +100,15 @@
       "SZK01010101010101/tesla-rootssh": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
-        "pushed_at": "2027-01-02T12:48:13Z",
+        "pushed_at": "2027-01-02T17:58:18Z",
         "pushed_at_source": "api",
-        "stars": 889,
+        "stars": 892,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
         "disabled": false,
-        "latest_release": "v1.1.15",
-        "latest_commit": "4cebd6a4",
+        "latest_release": "v1.1.16",
+        "latest_commit": "ca23bb4e",
         "readme_firmware": [
           "2026.26.200.11",
           "2026.26.300.12"
@@ -109,8 +127,8 @@
           "卡密",
           "联网激活"
         ],
-        "readme_hash": "b60aa43277864f27c2e5d66525be73515557c4af0604ed0fc98f586854959092",
-        "last_readme_check": "2027-01-02T12:56:32+00:00"
+        "readme_hash": "a60bef8278a9a6e3a4d8ecca84571689a3068557b07a4dcf6c59ce815559cc18",
+        "last_readme_check": "2027-01-02T18:53:43+00:00"
       },
       "981773252/tesla-usb-root-mark-panel": {
         "route": "udev-REMOVE_CMD",
@@ -344,7 +362,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 173,
+        "stars": 175,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -617,7 +635,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 312,
+        "stars": 316,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-02T16:46:07Z",
@@ -662,7 +680,7 @@
         "first_seen": "2027-01-01T02:57:56+00:00"
       },
       "emo666/tesla-20011-oneclick-root": {
-        "stars": 14,
+        "stars": 15,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-02T06:41:46Z",
@@ -689,7 +707,7 @@
         "first_seen": "2027-01-02T09:48:56+00:00"
       },
       "bruce-ming/awesome-tesla-apps": {
-        "stars": 23,
+        "stars": 25,
         "route": "no-root-alternative",
         "query": "PlaidBox tesla",
         "pushed_at": "2027-01-02T14:48:31Z",
@@ -707,13 +725,22 @@
         "first_seen": "2027-01-02T14:45:58+00:00"
       },
       "bruce-ming/tesla-remote-desktop": {
-        "stars": 6,
+        "stars": 7,
         "route": "no-root-alternative",
         "query": "PlaidBox tesla",
         "pushed_at": "2027-01-02T06:52:00Z",
         "created_at": "2027-01-02T05:28:44Z",
         "description": "High-performance single-client remote desktop for Tesla PlaidBox vehicles",
         "first_seen": "2027-01-02T15:43:30+00:00"
+      },
+      "sisyphusyi/tcarlink": {
+        "stars": 5,
+        "route": "no-root-alternative",
+        "query": "PlaidBox tesla",
+        "pushed_at": "2027-01-01T09:23:32Z",
+        "created_at": "2027-01-01T09:15:10Z",
+        "description": "特斯拉车机 ICCOA CarLink 互联插件 (PlaidBox L4) | 支持 AMD Ryzen (MCU3) & Intel Atom | OPPO Car+ / 小米 CarWith / vivo / 三星 60fps 有线投屏、半屏自适应与车载 4G 共享",
+        "first_seen": "2027-01-02T18:54:32+00:00"
       }
     },
     "firmware": {
@@ -1495,7 +1522,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T17:42:20+00:00",
+      "last_check": "2027-01-02T18:54:33+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1518,8 +1545,8 @@
         }
       }
     },
-    "run_count": 68,
-    "generated_at": "2027-01-02T17:42:20+00:00",
+    "run_count": 69,
+    "generated_at": "2027-01-02T18:54:33+00:00",
     "baseline": true
   }
 }
