@@ -1,50 +1,13 @@
 {
-  "generated_at": "2027-01-02T12:57:21+00:00",
+  "generated_at": "2027-01-02T13:53:49+00:00",
   "baseline": false,
-  "api_calls": 64,
+  "api_calls": 63,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4956,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 19,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
-      "detail": "pushed_at: 2027-01-02T06:11:17Z → 2027-01-02T12:48:13Z",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
-      "time": "2027-01-02T12:56:31+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新提交: SZK01010101010101/tesla-rootssh@4cebd6a4",
-      "detail": "Merge pull request #74 from dos1in/fix/refresh-nic-before-usb-write",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/4cebd6a4224902a613163bfb3b2f1826c115e079",
-      "time": "2027-01-02T12:56:32+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "title": "仓库有新推送: Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "detail": "pushed_at: 2027-01-02T05:46:47Z → 2027-01-02T12:02:29Z",
-      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "time": "2027-01-02T12:56:35+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "Bruce-Ming/tesla-infoz-usb-lvm-root",
-      "title": "新提交: Bruce-Ming/tesla-infoz-usb-lvm-root@1b080a8a",
-      "detail": "Distinguish own and community Tesla projects",
-      "url": "https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root/commit/1b080a8a7ea4fac983967f48de14a35d49de5234",
-      "time": "2027-01-02T12:56:35+00:00"
-    }
-  ],
+  "events": [],
   "warnings": [],
   "state": {
     "repos": {
@@ -76,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 565,
+        "stars": 566,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -102,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T12:48:13Z",
         "pushed_at_source": "api",
-        "stars": 848,
+        "stars": 858,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -154,7 +117,7 @@
           "赞助token"
         ],
         "readme_hash": "28d689d4c128caf659993a3f5f7bf108590aabb0f84920d6ab441d1ed74fcb82",
-        "last_readme_check": "2027-01-01T13:03:04+00:00"
+        "last_readme_check": "2027-01-02T13:52:54+00:00"
       },
       "Kaiser-DMr/esp32-lvm-gadget-static-analysis": {
         "route": "LVM-PV",
@@ -210,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T12:02:29Z",
         "pushed_at_source": "api",
-        "stars": 246,
+        "stars": 247,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -237,7 +200,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T09:05:37Z",
         "pushed_at_source": "api",
-        "stars": 269,
+        "stars": 271,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -302,7 +265,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T08:10:18Z",
         "pushed_at_source": "api",
-        "stars": 62,
+        "stars": 63,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
         "archived": false,
@@ -362,7 +325,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 168,
+        "stars": 169,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -635,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 294,
+        "stars": 297,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T12:54:29Z",
@@ -653,7 +616,7 @@
         "first_seen": "2026-12-31T14:07:11+00:00"
       },
       "aa8673045-lang/tesla-infoz-30012-revive": {
-        "stars": 19,
+        "stars": 20,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T06:21:03Z",
@@ -671,7 +634,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 81,
+        "stars": 82,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T15:10:34Z",
@@ -698,7 +661,7 @@
         "first_seen": "2027-01-01T17:43:52+00:00"
       },
       "caryanchan/tesla-usb-root-for-atom": {
-        "stars": 14,
+        "stars": 17,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-02T07:52:34Z",
@@ -1486,7 +1449,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T12:57:21+00:00",
+      "last_check": "2027-01-02T13:53:49+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1509,8 +1472,8 @@
         }
       }
     },
-    "run_count": 63,
-    "generated_at": "2027-01-02T12:57:21+00:00",
+    "run_count": 64,
+    "generated_at": "2027-01-02T13:53:49+00:00",
     "baseline": true
   }
 }
