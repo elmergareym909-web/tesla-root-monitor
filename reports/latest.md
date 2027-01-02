@@ -1,16 +1,16 @@
 # Tesla 车机 Root 开源生态 · 增量监控报告
 
-- 生成时间：2027-01-02T19:47:08+00:00
+- 生成时间：2027-01-02T20:45:17+00:00
 - 监控仓库：22 个；累计发现：23 个
-- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4956
+- GitHub API 请求：62 次；GitHub 通道缓存补全：0 次；剩余配额：4981
 - 事件统计：P0 0 · P1 0 · P2 0
 
 ## 核心仓库快照
 
 | 仓库 | 路线 | 星标 | 许可 | 最新版本 | 最新提交 | 最近推送 |
 |---|---|---:|---|---|---|---|
-| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 895 | NO-LICENSE | v1.1.16 | ca23bb4e | 2027-01-02 |
-| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 575 | NOASSERTION | v1.0.5 | ad963d52 | 2027-01-01 |
+| [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) | udev-REMOVE_CMD | 896 | NO-LICENSE | v1.1.16 | ca23bb4e | 2027-01-02 |
+| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | udev-REMOVE_CMD | 576 | NOASSERTION | v1.0.5 | ad963d52 | 2027-01-01 |
 | [XiaoMiku01/allplay-tesla](https://github.com/XiaoMiku01/allplay-tesla) | root-dependent | 342 | MIT | - | 37a2c252 | 2026-12-31 |
 | [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) | no-root-alternative | 283 | AGPL-3.0 | v2.9.2 | dd962007 | 2027-01-02 |
 | [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) | LVM-PV | 256 | MIT | v1.0.0 | acf9d0a3 | 2027-01-02 |
@@ -81,4 +81,4 @@
 - 关注两类供应链风险：公开示例 SSH 私钥被复用、以及仓库新增卡密/联网激活或改为非 OSI 许可。
 
 ---
-生成于 2027-01-02T19:47:08 · Tesla 车机 Root 开源生态监控
+生成于 2027-01-02T20:45:17 · Tesla 车机 Root 开源生态监控

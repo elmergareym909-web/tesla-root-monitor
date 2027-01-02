@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T19:47:08+00:00",
+  "generated_at": "2027-01-02T20:45:17+00:00",
   "baseline": false,
   "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4956,
+  "rate_limit_remaining": 4981,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 23,
@@ -39,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 575,
+        "stars": 576,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -65,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T17:58:18Z",
         "pushed_at_source": "api",
-        "stars": 895,
+        "stars": 896,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -1485,7 +1485,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T19:47:08+00:00",
+      "last_check": "2027-01-02T20:45:17+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1508,8 +1508,8 @@
         }
       }
     },
-    "run_count": 70,
-    "generated_at": "2027-01-02T19:47:08+00:00",
+    "run_count": 71,
+    "generated_at": "2027-01-02T20:45:17+00:00",
     "baseline": true
   }
 }
