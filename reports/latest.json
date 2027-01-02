@@ -1,41 +1,13 @@
 {
-  "generated_at": "2027-01-02T09:49:29+00:00",
+  "generated_at": "2027-01-02T10:45:12+00:00",
   "baseline": false,
-  "api_calls": 64,
+  "api_calls": 63,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4958,
+  "rate_limit_remaining": 4978,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 19,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "jiahao2333/PlaidBox",
-      "title": "仓库有新推送: jiahao2333/PlaidBox",
-      "detail": "pushed_at: 2027-01-01T15:56:30Z → 2027-01-02T09:05:37Z",
-      "url": "https://github.com/jiahao2333/PlaidBox",
-      "time": "2027-01-02T09:48:38+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "jiahao2333/PlaidBox",
-      "title": "新提交: jiahao2333/PlaidBox@dd962007",
-      "detail": "release: PlaidBox v2.10.3 (auto-sync on open, post-install desktop reload bar, merge PR #12 & rebuild binaries)",
-      "url": "https://github.com/jiahao2333/PlaidBox/commit/dd962007ed5b12d0a2eea0b216b5384525dc8a17",
-      "time": "2027-01-02T09:48:39+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_project",
-      "repo": "CARyanChan/Tesla-USB-Root-for-Atom",
-      "title": "发现新项目: CARyanChan/Tesla-USB-Root-for-Atom (6★)",
-      "detail": "[firmware-specific] 查询 '\"2026.26.300.12\" root tesla' · Tesla-USB-Root for Atom — Atom MCU2 (2026.26.300.12) 专用：一插即 root 工具箱（全屏UI / EAP / 召唤 / 哨兵实时摄像头 / TSU 整合）",
-      "url": "https://github.com/CARyanChan/Tesla-USB-Root-for-Atom",
-      "time": "2027-01-02T09:48:56+00:00"
-    }
-  ],
+  "events": [],
   "warnings": [],
   "state": {
     "repos": {
@@ -67,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 562,
+        "stars": 563,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -86,14 +58,14 @@
           "MITNC"
         ],
         "readme_hash": "be853342c555caadae7e50b871ebff4788f68fdf42da220cacba905f4e65cd03",
-        "last_readme_check": "2027-01-01T09:56:42+00:00"
+        "last_readme_check": "2027-01-02T10:44:23+00:00"
       },
       "SZK01010101010101/tesla-rootssh": {
         "route": "udev-REMOVE_CMD",
         "tier": "core",
         "pushed_at": "2027-01-02T06:11:17Z",
         "pushed_at_source": "api",
-        "stars": 818,
+        "stars": 826,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -126,7 +98,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T11:59:43Z",
         "pushed_at_source": "api",
-        "stars": 89,
+        "stars": 90,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
@@ -201,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T05:46:47Z",
         "pushed_at_source": "api",
-        "stars": 239,
+        "stars": 243,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -228,7 +200,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T09:05:37Z",
         "pushed_at_source": "api",
-        "stars": 264,
+        "stars": 265,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -246,7 +218,7 @@
         "tier": "core",
         "pushed_at": "2026-12-28T06:56:30Z",
         "pushed_at_source": "api",
-        "stars": 45,
+        "stars": 47,
         "license": "MIT",
         "description": "Tesla Intel MCU2 (2026.26.200.11) Root toolkit: USB root, RootSSH, Tailscale remote access, and runtime OTA blocking | Tesla Intel MCU2 车机 Root 工具集：U 盘 Root、RootSSH、Tailscale 远程入口与 OTA 拦截",
         "archived": false,
@@ -270,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 335,
+        "stars": 336,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -293,7 +265,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T08:10:18Z",
         "pushed_at_source": "api",
-        "stars": 61,
+        "stars": 62,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
         "archived": false,
@@ -353,7 +325,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-30T13:33:17Z",
         "pushed_at_source": "api",
-        "stars": 164,
+        "stars": 165,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）| Native CarPlay receiver for the Tesla Intel MCU2 head unit",
         "archived": false,
@@ -393,7 +365,7 @@
         "tier": "ecosystem",
         "pushed_at": "2026-12-19T16:58:43Z",
         "pushed_at_source": "api",
-        "stars": 72,
+        "stars": 73,
         "license": "MIT",
         "description": "Run the native Tesla infotainment UI on Linux and Windows WSLg, with Chromium, dual-display support, vehicle-state emulation, and TeslaCam telemetry replay.",
         "archived": false,
@@ -581,7 +553,7 @@
         "first_seen": "2026-12-30T13:50:53+00:00"
       },
       "zzctines/tesla-infoz-drive-modes-tlssc": {
-        "stars": 41,
+        "stars": 42,
         "route": "firmware-patch",
         "query": "tesla-infoz",
         "pushed_at": "2026-12-25T03:27:45Z",
@@ -626,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 282,
+        "stars": 286,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T12:54:29Z",
@@ -662,7 +634,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 75,
+        "stars": 76,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T15:10:34Z",
@@ -689,7 +661,7 @@
         "first_seen": "2027-01-01T17:43:52+00:00"
       },
       "caryanchan/tesla-usb-root-for-atom": {
-        "stars": 6,
+        "stars": 8,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-02T07:52:34Z",
@@ -1477,7 +1449,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T09:49:29+00:00",
+      "last_check": "2027-01-02T10:45:12+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1500,8 +1472,8 @@
         }
       }
     },
-    "run_count": 60,
-    "generated_at": "2027-01-02T09:49:29+00:00",
+    "run_count": 61,
+    "generated_at": "2027-01-02T10:45:12+00:00",
     "baseline": true
   }
 }
