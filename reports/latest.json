@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T02:02:10+00:00",
+  "generated_at": "2027-01-02T02:55:54+00:00",
   "baseline": false,
   "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4957,
+  "rate_limit_remaining": 4979,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 18,
@@ -16,7 +16,7 @@
         "tier": "core",
         "pushed_at": "2026-12-17T01:56:25Z",
         "pushed_at_source": "api",
-        "stars": 14,
+        "stars": 15,
         "license": "NO-LICENSE",
         "description": "Tesla firmware audit and fixed-marker USB command-path research notes.",
         "archived": false,
@@ -39,7 +39,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T09:38:05Z",
         "pushed_at_source": "api",
-        "stars": 548,
+        "stars": 550,
         "license": "NOASSERTION",
         "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
         "archived": false,
@@ -65,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T10:04:14Z",
         "pushed_at_source": "api",
-        "stars": 757,
+        "stars": 763,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -98,7 +98,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T11:59:43Z",
         "pushed_at_source": "api",
-        "stars": 83,
+        "stars": 84,
         "license": "NOASSERTION",
         "description": "Tesla USB Root Mark 面板：Windows/macOS 一键启动 + U盘Root/SSH + 车机功能补丁可装可删",
         "archived": false,
@@ -173,7 +173,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T06:45:19Z",
         "pushed_at_source": "api",
-        "stars": 226,
+        "stars": 227,
         "license": "MIT",
         "description": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
         "archived": false,
@@ -200,7 +200,7 @@
         "tier": "core",
         "pushed_at": "2027-01-01T15:56:30Z",
         "pushed_at_source": "api",
-        "stars": 258,
+        "stars": 260,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -242,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 327,
+        "stars": 326,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -598,7 +598,7 @@
         "first_seen": "2026-12-30T20:39:17+00:00"
       },
       "981773252/tesla-usb-autoinstall": {
-        "stars": 253,
+        "stars": 255,
         "route": "firmware-specific",
         "query": "\"2026.26.200.11\" tesla",
         "pushed_at": "2027-01-01T12:54:29Z",
@@ -607,7 +607,7 @@
         "first_seen": "2026-12-31T06:00:24+00:00"
       },
       "zeenwee/tesla-root-300": {
-        "stars": 7,
+        "stars": 8,
         "route": "LVM-PV",
         "query": "esp32-lvm-gadget",
         "pushed_at": "2026-12-31T17:45:25Z",
@@ -634,7 +634,7 @@
         "first_seen": "2027-01-01T02:57:53+00:00"
       },
       "emo666/tesla-30012-oneclick-root": {
-        "stars": 59,
+        "stars": 61,
         "route": "firmware-specific",
         "query": "\"2026.26.300.12\" root tesla",
         "pushed_at": "2027-01-01T15:10:34Z",
@@ -1440,7 +1440,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T02:02:10+00:00",
+      "last_check": "2027-01-02T02:55:54+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1463,8 +1463,8 @@
         }
       }
     },
-    "run_count": 52,
-    "generated_at": "2027-01-02T02:02:10+00:00",
+    "run_count": 53,
+    "generated_at": "2027-01-02T02:55:54+00:00",
     "baseline": true
   }
 }
