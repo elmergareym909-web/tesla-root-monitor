@@ -54,7 +54,7 @@
       "tier": "core",
       "pushed_at": "2027-01-02T17:58:18Z",
       "pushed_at_source": "api",
-      "stars": 892,
+      "stars": 895,
       "license": "NO-LICENSE",
       "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
       "archived": false,
@@ -189,7 +189,7 @@
       "tier": "core",
       "pushed_at": "2027-01-02T09:05:37Z",
       "pushed_at_source": "api",
-      "stars": 282,
+      "stars": 283,
       "license": "AGPL-3.0",
       "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
       "archived": false,
@@ -231,7 +231,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T02:39:23Z",
       "pushed_at_source": "api",
-      "stars": 341,
+      "stars": 342,
       "license": "MIT",
       "description": "",
       "archived": false,
@@ -254,7 +254,7 @@
       "tier": "core",
       "pushed_at": "2026-12-31T08:10:18Z",
       "pushed_at_source": "api",
-      "stars": 65,
+      "stars": 66,
       "license": "GPL-3.0",
       "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
       "archived": false,
@@ -659,7 +659,7 @@
       "first_seen": "2027-01-02T09:48:56+00:00"
     },
     "bruce-ming/awesome-tesla-apps": {
-      "stars": 25,
+      "stars": 27,
       "route": "no-root-alternative",
       "query": "PlaidBox tesla",
       "pushed_at": "2027-01-02T14:48:31Z",
@@ -671,7 +671,7 @@
       "stars": 9,
       "route": "no-root-alternative",
       "query": "PlaidBox tesla",
-      "pushed_at": "2027-01-02T16:59:24Z",
+      "pushed_at": "2027-01-02T19:20:00Z",
       "created_at": "2027-01-02T05:14:47Z",
       "description": "VEGA · Tesla 车机工坊 — 原生车机控制台：重构 PlaidBox 工程师界面（Tesla 2026.26.300.12 / x86_64），含一键安装脚本",
       "first_seen": "2027-01-02T14:45:58+00:00"
@@ -1474,7 +1474,7 @@
       "2026.46.25.4",
       "2026.46.3.2"
     ],
-    "last_check": "2027-01-02T18:54:33+00:00",
+    "last_check": "2027-01-02T19:47:08+00:00",
     "known": {
       "vulnerable_verified": [
         "2026.26.200.11",
@@ -1497,7 +1497,7 @@
       }
     }
   },
-  "run_count": 69,
-  "generated_at": "2027-01-02T18:54:33+00:00",
+  "run_count": 70,
+  "generated_at": "2027-01-02T19:47:08+00:00",
   "baseline": true
 }

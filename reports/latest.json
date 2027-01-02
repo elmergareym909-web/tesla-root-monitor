@@ -1,50 +1,13 @@
 {
-  "generated_at": "2027-01-02T18:54:33+00:00",
+  "generated_at": "2027-01-02T19:47:08+00:00",
   "baseline": false,
-  "api_calls": 63,
+  "api_calls": 62,
   "supplement_hits": 0,
-  "rate_limit_remaining": 4978,
+  "rate_limit_remaining": 4956,
   "rate_limit_search": 14,
   "watched_count": 22,
   "discovered_count": 23,
-  "events": [
-    {
-      "priority": "P1",
-      "type": "repo_push",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "仓库有新推送: SZK01010101010101/tesla-rootssh",
-      "detail": "pushed_at: 2027-01-02T12:48:13Z → 2027-01-02T17:58:18Z",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
-      "time": "2027-01-02T18:53:43+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_release",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新版本发布: SZK01010101010101/tesla-rootssh v1.1.16",
-      "detail": "**新增** - **每日数据限值突破**（车机补丁 A 区新按钮 + `--datalimit` / `--datalimit-revert`）：按 `.dynsym` 符号名定位 `WebcamManager::dataLimitReached` / `summonParkLimitReached`，入口 5 字节换成 `b0 00 c3 90 90`（`mov al,0; ret`）恒 false，并把 `trackDataUsage` 里两条累加指令（`addl %ebp,%r13d` / `addl %ebp,%r12d`）换成 `xor`，`",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/releases/tag/v1.1.16",
-      "time": "2027-01-02T18:53:43+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_commit",
-      "repo": "SZK01010101010101/tesla-rootssh",
-      "title": "新提交: SZK01010101010101/tesla-rootssh@ca23bb4e",
-      "detail": "v1.1.16：数据限值突破（datalimit）+ 截图按钮（菜单第 11 项雨刮速度改为截图）+ Atom 文案清理",
-      "url": "https://github.com/SZK01010101010101/tesla-rootssh/commit/ca23bb4e4c0d4ea1c433efecab3c22065cd49b42",
-      "time": "2027-01-02T18:53:43+00:00"
-    },
-    {
-      "priority": "P1",
-      "type": "new_project",
-      "repo": "sisyphusyi/TCarLink",
-      "title": "发现新项目: sisyphusyi/TCarLink (5★)",
-      "detail": "[no-root-alternative] 查询 'PlaidBox tesla' · 特斯拉车机 ICCOA CarLink 互联插件 (PlaidBox L4) | 支持 AMD Ryzen (MCU3) & Intel Atom | OPPO Car+ / 小米 CarWith / vivo / 三星 60fps 有线投屏、半屏自适应与车载 4G 共享",
-      "url": "https://github.com/sisyphusyi/TCarLink",
-      "time": "2027-01-02T18:54:32+00:00"
-    }
-  ],
+  "events": [],
   "warnings": [],
   "state": {
     "repos": {
@@ -102,7 +65,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T17:58:18Z",
         "pushed_at_source": "api",
-        "stars": 892,
+        "stars": 895,
         "license": "NO-LICENSE",
         "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
         "archived": false,
@@ -237,7 +200,7 @@
         "tier": "core",
         "pushed_at": "2027-01-02T09:05:37Z",
         "pushed_at_source": "api",
-        "stars": 282,
+        "stars": 283,
         "license": "AGPL-3.0",
         "description": "PlaidBox: Zero-Patch Pure-Chromium AppStore & Self-Hosted Control Plane for Tesla INFOZ",
         "archived": false,
@@ -279,7 +242,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T02:39:23Z",
         "pushed_at_source": "api",
-        "stars": 341,
+        "stars": 342,
         "license": "MIT",
         "description": "",
         "archived": false,
@@ -302,7 +265,7 @@
         "tier": "core",
         "pushed_at": "2026-12-31T08:10:18Z",
         "pushed_at_source": "api",
-        "stars": 65,
+        "stars": 66,
         "license": "GPL-3.0",
         "description": "在 Tesla Intel MCU2 车机上原生运行的 CarPlay 接收端（非官方，实验性）｜最初 fork 自 DooperJ/MCU2-CarPlay，现已独立维护 | Native CarPlay receiver for the Tesla Intel MCU2 head unit, originally forked from DooperJ/MCU2-CarPlay",
         "archived": false,
@@ -707,7 +670,7 @@
         "first_seen": "2027-01-02T09:48:56+00:00"
       },
       "bruce-ming/awesome-tesla-apps": {
-        "stars": 25,
+        "stars": 27,
         "route": "no-root-alternative",
         "query": "PlaidBox tesla",
         "pushed_at": "2027-01-02T14:48:31Z",
@@ -719,7 +682,7 @@
         "stars": 9,
         "route": "no-root-alternative",
         "query": "PlaidBox tesla",
-        "pushed_at": "2027-01-02T16:59:24Z",
+        "pushed_at": "2027-01-02T19:20:00Z",
         "created_at": "2027-01-02T05:14:47Z",
         "description": "VEGA · Tesla 车机工坊 — 原生车机控制台：重构 PlaidBox 工程师界面（Tesla 2026.26.300.12 / x86_64），含一键安装脚本",
         "first_seen": "2027-01-02T14:45:58+00:00"
@@ -1522,7 +1485,7 @@
         "2026.46.25.4",
         "2026.46.3.2"
       ],
-      "last_check": "2027-01-02T18:54:33+00:00",
+      "last_check": "2027-01-02T19:47:08+00:00",
       "known": {
         "vulnerable_verified": [
           "2026.26.200.11",
@@ -1545,8 +1508,8 @@
         }
       }
     },
-    "run_count": 69,
-    "generated_at": "2027-01-02T18:54:33+00:00",
+    "run_count": 70,
+    "generated_at": "2027-01-02T19:47:08+00:00",
     "baseline": true
   }
 }
